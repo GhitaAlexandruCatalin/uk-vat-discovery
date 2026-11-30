@@ -1,0 +1,7 @@
+.venv/
+research/raw/
+*.pdf
+__pycache__/
+*.pyc
+.DS_Store
+*.sqlite

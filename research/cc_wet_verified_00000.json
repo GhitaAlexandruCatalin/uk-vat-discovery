@@ -1,0 +1,438 @@
+{
+  "cc_both_verified": [
+    {
+      "url": "http://touch-base.com/about.html",
+      "ch_records": {
+        "02170438": {
+          "company_name": "TOUCH-BASE LIMITED",
+          "status": "Active",
+          "postcode": "BH14 8UF",
+          "addr1": "23A CHURCH ROAD",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "510721689": {
+          "vat": "510721689",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "TOUCH-BASE LTD C/O SSM ACCOUNTANTS LTD",
+          "hmrc_address": "23A CHURCH ROAD POOLE DORSET BH14 8UF GB",
+          "raw_snippet": " Valid UK VAT number 510721689 VAT registration details Registered business name TOUCH-BASE LTD C/O SSM ACCOUNTANTS LTD Registered business address 23A CHURCH ROAD POOLE DORSET BH14 8UF GB Search completed on 22 November 2026 at 5:48pm (GMT). Print o"
+        }
+      }
+    },
+    {
+      "url": "https://blog.zensoftware.co.uk/2014/12/01/threat-report-apple-users-becoming-1-target-shellshock-bug-ebola/",
+      "ch_records": {
+        "04097823": {
+          "company_name": "ZEN SOFTWARE LIMITED",
+          "status": "Active - Proposal to Strike off",
+          "postcode": "YO7 3BX",
+          "addr1": "2.1 HURSTWOOD BUSINESS CENTRE",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "748852779": {
+          "vat": "748852779",
+          "valid": false,
+          "status_slug": "unknown",
+          "hmrc_name": null,
+          "hmrc_address": null,
+          "raw_snippet": " VAT registration not found You searched for \u2018 748852779 \u2019. We could not find a matching VAT registration for this VAT number. Databases may not yet include new VAT registrations if they have only been registered within 48 hours. Search completed on "
+        }
+      }
+    },
+    {
+      "url": "https://draindepot.co.uk/product/dpm-gas-barriers-10401/110mm-penitration-top-hat-inc-bands-th110",
+      "ch_records": {
+        "06478686": {
+          "company_name": "DRAIN DEPOT LTD",
+          "status": "Active",
+          "postcode": "SN2 2QJ",
+          "addr1": "UNIT D ALPHA CENTRE",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "938145311": {
+          "vat": "938145311",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "DRAIN DEPOT LTD",
+          "hmrc_address": "UNIT D, THE ALPHA CENTRE CHENEY MANOR INDUSTRIAL EST SWINDON SN2 2QJ GB",
+          "raw_snippet": " Valid UK VAT number 938145311 VAT registration details Registered business name DRAIN DEPOT LTD Registered business address UNIT D, THE ALPHA CENTRE CHENEY MANOR INDUSTRIAL EST SWINDON SN2 2QJ GB Search completed on 22 November 2026 at 5:48pm (GMT)."
+        }
+      }
+    },
+    {
+      "url": "https://exambeacon.com/11-plus/schools/kesteven-grantham-girls-school",
+      "ch_records": {
+        "09089974": {
+          "company_name": "EXAM PAPERS PLUS LTD",
+          "status": "Active",
+          "postcode": "EC1R 0NE",
+          "addr1": "40 BOWLING GREEN LANE",
+          "accounts_category": "SMALL"
+        }
+      },
+      "hmrc_records": {
+        "264786265": {
+          "vat": "264786265",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "EXAM PAPERS PLUS LTD",
+          "hmrc_address": "40 BOWLING GREEN LANE CLERKENWELL LONDON EC1R 0NE GB",
+          "raw_snippet": " Valid UK VAT number 264786265 VAT registration details Registered business name EXAM PAPERS PLUS LTD Registered business address 40 BOWLING GREEN LANE CLERKENWELL LONDON EC1R 0NE GB Search completed on 22 November 2026 at 5:48pm (GMT). Print or save"
+        }
+      }
+    },
+    {
+      "url": "https://fenwicks-estates.co.uk/component/users/login?return=aHR0cHM6Ly9mZW53aWNrcy1lc3RhdGVzLmNvLnVrL3Byb3BlcnRpZXMtZm9yLXNhbGUvcHJvcGVydHkvMTI3ODM4ODctcmVkbGFuZHMtbGFuZS1mYXJlaGFt&Itemid=101",
+      "ch_records": {
+        "05394595": {
+          "company_name": "FENWICKS ESTATES LIMITED",
+          "status": "Active",
+          "postcode": "PO16 0BG",
+          "addr1": "3 WEST STREET",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        },
+        "12870723": {
+          "company_name": "FENWICKS ESTATES (PORTCHESTER) LTD",
+          "status": "Active",
+          "postcode": "PO16 9UQ",
+          "addr1": "92 WEST STREET",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "811999694": {
+          "vat": "811999694",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "FENWICKS ESTATES LIMITED",
+          "hmrc_address": "3 WEST STREET FAREHAM PO16 0BG GB",
+          "raw_snippet": " Valid UK VAT number 811999694 VAT registration details Registered business name FENWICKS ESTATES LIMITED Registered business address 3 WEST STREET FAREHAM PO16 0BG GB Search completed on 22 November 2026 at 5:48pm (GMT). Print or save this page Chec"
+        },
+        "362314422": {
+          "vat": "362314422",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "FENWICKS ESTATES (LEE AND GOSPORT) LTD",
+          "hmrc_address": "114 HIGH STREET LEE-ON-THE-SOLENT HAMPSHIRE PO13 9DA GB",
+          "raw_snippet": " Valid UK VAT number 362314422 VAT registration details Registered business name FENWICKS ESTATES (LEE AND GOSPORT) LTD Registered business address 114 HIGH STREET LEE-ON-THE-SOLENT HAMPSHIRE PO13 9DA GB Search completed on 22 November 2026 at 5:48pm"
+        },
+        "362303331": {
+          "vat": "362303331",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "FENWICKS ESTATES (PORTCHESTER) LTD",
+          "hmrc_address": "92 WEST STREET PORTCHESTER FAREHAM HAMPSHIRE PO16 9UQ GB",
+          "raw_snippet": " Valid UK VAT number 362303331 VAT registration details Registered business name FENWICKS ESTATES (PORTCHESTER) LTD Registered business address 92 WEST STREET PORTCHESTER FAREHAM HAMPSHIRE PO16 9UQ GB Search completed on 22 November 2026 at 5:48pm (G"
+        }
+      }
+    },
+    {
+      "url": "https://owltutors.co.uk/tutor/392/",
+      "ch_records": {
+        "07679444": {
+          "company_name": "OWL TUTORS LIMITED",
+          "status": "Active",
+          "postcode": "SW8 3JX",
+          "addr1": "UNIT 2A PLOUGH BREWERY",
+          "accounts_category": "MICRO ENTITY"
+        }
+      },
+      "hmrc_records": {
+        "182078794": {
+          "vat": "182078794",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "OWL TUTORS LIMITED",
+          "hmrc_address": "UNIT 2A PLOUGH BREWERY 516 WANDSWORTH ROAD LONDON SW8 3JX GB",
+          "raw_snippet": " Valid UK VAT number 182078794 VAT registration details Registered business name OWL TUTORS LIMITED Registered business address UNIT 2A PLOUGH BREWERY 516 WANDSWORTH ROAD LONDON SW8 3JX GB Search completed on 22 November 2026 at 5:48pm (GMT). Print o"
+        }
+      }
+    },
+    {
+      "url": "https://rangeandroad.co.uk/vehicle-details/new-can-am-outlander-max-xt-t-700-abs-for-sale-range-road-n225/",
+      "ch_records": {
+        "15559177": {
+          "company_name": "RANGE AND ROAD LIMITED",
+          "status": "Active",
+          "postcode": "IP25 6JB",
+          "addr1": "SOUTH BLOCK NEATON BUSINESS PARK",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "465810284": {
+          "vat": "465810284",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "RANGE AND ROAD LIMITED",
+          "hmrc_address": "SOUTH BLOCK NEATON BUSINESS PARK NORWICH ROAD WATTON IP25 6JB GB",
+          "raw_snippet": " Valid UK VAT number 465810284 VAT registration details Registered business name RANGE AND ROAD LIMITED Registered business address SOUTH BLOCK NEATON BUSINESS PARK NORWICH ROAD WATTON IP25 6JB GB Search completed on 22 November 2026 at 5:48pm (GMT)."
+        }
+      }
+    },
+    {
+      "url": "https://societymatterscic.com/course/tier-2-strategy-package/",
+      "ch_records": {
+        "07969715": {
+          "company_name": "SOCIETY MATTERS COMMUNITY INTEREST COMPANY",
+          "status": "Active",
+          "postcode": "NE8 1BG",
+          "addr1": "THE DAVIDSON BUILDING",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "484972535": {
+          "vat": "484972535",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "CITIZENS ADVICE GATESHEAD",
+          "hmrc_address": "THE DAVIDSON BUILDING SWAN STREET GATESHEAD NE8 1BG GB",
+          "raw_snippet": " Valid UK VAT number 484972535 VAT registration details Registered business name CITIZENS ADVICE GATESHEAD Registered business address THE DAVIDSON BUILDING SWAN STREET GATESHEAD NE8 1BG GB Search completed on 22 November 2026 at 5:48pm (GMT). Print "
+        }
+      }
+    },
+    {
+      "url": "https://www.10outof10.co.uk/acatalog/Chamsys-MagicQ-MQ50----100-055-55801.html",
+      "ch_records": {
+        "02455157": {
+          "company_name": "10 OUT OF 10 PRODUCTIONS LTD",
+          "status": "Active",
+          "postcode": "TR15 3JQ",
+          "addr1": "MIA CASA",
+          "accounts_category": "UNAUDITED ABRIDGED"
+        }
+      },
+      "hmrc_records": {
+        "494486005": {
+          "vat": "494486005",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "TEN OUT OF TEN PRODUCTIONS LIMITED",
+          "hmrc_address": "5 METRO BUSINESS CENTRE KANGLEY BRIDGE ROAD SYDENHAM LONDON SE26 5BW GB",
+          "raw_snippet": " Valid UK VAT number 494486005 VAT registration details Registered business name TEN OUT OF TEN PRODUCTIONS LIMITED Registered business address 5 METRO BUSINESS CENTRE KANGLEY BRIDGE ROAD SYDENHAM LONDON SE26 5BW GB Search completed on 22 November 20"
+        }
+      }
+    },
+    {
+      "url": "https://www.aliestreet.com/no/occasionwear/item/ASLUNB/Luna-Midi-Dress-(Black).html?src=hpfeat",
+      "ch_records": {
+        "06893999": {
+          "company_name": "TIFFANY ROSE LIMITED",
+          "status": "Active",
+          "postcode": "SM2 7AJ",
+          "addr1": "2 VILLIERS COURT",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "805767804": {
+          "vat": "805767804",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "TIFFANY ROSE LTD",
+          "hmrc_address": "41 ROUNTON ROAD CHURCH CROOKHAM FLEET GU52 6JH GB",
+          "raw_snippet": " Valid UK VAT number 805767804 VAT registration details Registered business name TIFFANY ROSE LTD Registered business address 41 ROUNTON ROAD CHURCH CROOKHAM FLEET GU52 6JH GB Search completed on 22 November 2026 at 5:48pm (GMT). Print or save this p"
+        }
+      }
+    },
+    {
+      "url": "https://www.chards.co.uk/category/buy-bars/a/niue/gold?stock_status=out_of_stock",
+      "ch_records": {
+        "01378220": {
+          "company_name": "CHARD (1964) LIMITED",
+          "status": "Active",
+          "postcode": "FY4 1RJ",
+          "addr1": "32 - 36 HARROWSIDE",
+          "accounts_category": "MEDIUM"
+        }
+      },
+      "hmrc_records": {
+        "157071274": {
+          "vat": "157071274",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "CHARD (1964) LIMITED",
+          "hmrc_address": "32-36 HARROWSIDE BLACKPOOL FY4 1RJ GB",
+          "raw_snippet": " Valid UK VAT number 157071274 VAT registration details Registered business name CHARD (1964) LIMITED Registered business address 32-36 HARROWSIDE BLACKPOOL FY4 1RJ GB Search completed on 22 November 2026 at 5:48pm (GMT). Print or save this page Chec"
+        }
+      }
+    },
+    {
+      "url": "https://www.cphart.co.uk/dios/",
+      "ch_records": {
+        "00889832": {
+          "company_name": "C.P. HART & SONS LIMITED",
+          "status": "Active",
+          "postcode": "CV34 6DY",
+          "addr1": "2 KINGMAKER COURT",
+          "accounts_category": "FULL"
+        }
+      },
+      "hmrc_records": {
+        "362023393": {
+          "vat": "362023393",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "WOLSELEY UK LIMITED",
+          "hmrc_address": "PO BOX 21 BOROUGHBRIDGE ROAD RIPON NORTH YORKSHIRE HG4 1SL GB",
+          "raw_snippet": " Valid UK VAT number 362023393 VAT registration details Registered business name WOLSELEY UK LIMITED Registered business address PO BOX 21 BOROUGHBRIDGE ROAD RIPON NORTH YORKSHIRE HG4 1SL GB Search completed on 22 November 2026 at 5:48pm (GMT). Print"
+        }
+      }
+    },
+    {
+      "url": "https://www.harborough-honey.co.uk/blog/",
+      "ch_records": {
+        "12355158": {
+          "company_name": "MARKET HARBOROUGH HONEY CO. LIMITED",
+          "status": "Active",
+          "postcode": "CV1 2NT",
+          "addr1": "UNION HOUSE",
+          "accounts_category": "MICRO ENTITY"
+        }
+      },
+      "hmrc_records": {
+        "378630171": {
+          "vat": "378630171",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "MARKET HARBOROUGH HONEY CO. LIMITED",
+          "hmrc_address": "111 NEW UNION STREET COVENTRY CV1 2NT GB",
+          "raw_snippet": " Valid UK VAT number 378630171 VAT registration details Registered business name MARKET HARBOROUGH HONEY CO. LIMITED Registered business address 111 NEW UNION STREET COVENTRY CV1 2NT GB Search completed on 22 November 2026 at 5:48pm (GMT). Print or s"
+        }
+      }
+    },
+    {
+      "url": "https://www.jacksonsdevon.co.uk/",
+      "ch_records": {
+        "13903356": {
+          "company_name": "PAUL JACKSON LANDSCAPING & FENCING LTD",
+          "status": "Active",
+          "postcode": "EX4 8AL",
+          "addr1": "80 WHIPTON VILLAGE ROAD",
+          "accounts_category": "MICRO ENTITY"
+        }
+      },
+      "hmrc_records": {
+        "407809389": {
+          "vat": "407809389",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "PAUL JACKSON LANDSCAPING &amp; F ENCING LTD",
+          "hmrc_address": "80 WHIPTON VILLAGE ROAD EXETER EX4 8AL GB",
+          "raw_snippet": " Valid UK VAT number 407809389 VAT registration details Registered business name PAUL JACKSON LANDSCAPING &amp; F ENCING LTD Registered business address 80 WHIPTON VILLAGE ROAD EXETER EX4 8AL GB Search completed on 22 November 2026 at 5:48pm (GMT). P"
+        }
+      }
+    },
+    {
+      "url": "https://www.joinrooster.co.uk/car/car-news/the-safest-cars-for-young-drivers-in-2024",
+      "ch_records": {
+        "13192646": {
+          "company_name": "ROOSTER FINANCIAL SERVICES LTD",
+          "status": "Active",
+          "postcode": "EC1V 2NX",
+          "addr1": "128 CITY ROAD",
+          "accounts_category": "MICRO ENTITY"
+        },
+        "11796310": {
+          "company_name": "ROOSTER TECHNOLOGY LTD",
+          "status": "Active",
+          "postcode": "EC1V 2NX",
+          "addr1": "128 CITY ROAD",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "480657861": {
+          "vat": "480657861",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "ROOSTER TECHNOLOGY LTD",
+          "hmrc_address": "ANNEXE LOWER FARM WHADDON LANE OWSLEBURY WINCHESTER SO21 1JL GB",
+          "raw_snippet": " Valid UK VAT number 480657861 VAT registration details Registered business name ROOSTER TECHNOLOGY LTD Registered business address ANNEXE LOWER FARM WHADDON LANE OWSLEBURY WINCHESTER SO21 1JL GB Search completed on 22 November 2026 at 5:48pm (GMT). "
+        }
+      }
+    },
+    {
+      "url": "https://www.thetipsterleague.com/tipper",
+      "ch_records": {
+        "10679114": {
+          "company_name": "THE TIPSTER LEAGUE LIMITED",
+          "status": "Active",
+          "postcode": "W1S 4JL",
+          "addr1": "3RD FLOOR, 45 ALBEMARLE STREET",
+          "accounts_category": "UNAUDITED ABRIDGED"
+        }
+      },
+      "hmrc_records": {
+        "276427086": {
+          "vat": "276427086",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "THE TIPSTER LEAGUE LIMITED",
+          "hmrc_address": "UNIT 3-4 DALTONGATE BUSINES DALTONGATE ULVERSTON LA12 7AJ GB",
+          "raw_snippet": " Valid UK VAT number 276427086 VAT registration details Registered business name THE TIPSTER LEAGUE LIMITED Registered business address UNIT 3-4 DALTONGATE BUSINES DALTONGATE ULVERSTON LA12 7AJ GB Search completed on 22 November 2026 at 5:48pm (GMT)."
+        }
+      }
+    },
+    {
+      "url": "https://www.westermans.com/blog/mdna/",
+      "ch_records": {
+        "04945851": {
+          "company_name": "WESTERMANS INTERNATIONAL LIMITED",
+          "status": "Active",
+          "postcode": "LE6 0FS",
+          "addr1": "UNIT 4 MARKFIELD ROAD",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "399623006": {
+          "vat": "399623006",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "WESTERMANS INTERNATIONAL LTD",
+          "hmrc_address": "MIDLAND DISTRIBUTION CENTRE MARKFIELD ROAD GROBY LEICESTER LE6 0FS GB",
+          "raw_snippet": " Valid UK VAT number 399623006 VAT registration details Registered business name WESTERMANS INTERNATIONAL LTD Registered business address MIDLAND DISTRIBUTION CENTRE MARKFIELD ROAD GROBY LEICESTER LE6 0FS GB Search completed on 22 November 2026 at 5:"
+        }
+      }
+    },
+    {
+      "url": "https://www.westermans.com/quotemehire.aspx?ID=20002&subject=Kemper%20CleanAirTower%20Extraction%20System%20inc%20Air%20Watch%20",
+      "ch_records": {
+        "04945851": {
+          "company_name": "WESTERMANS INTERNATIONAL LIMITED",
+          "status": "Active",
+          "postcode": "LE6 0FS",
+          "addr1": "UNIT 4 MARKFIELD ROAD",
+          "accounts_category": "TOTAL EXEMPTION FULL"
+        }
+      },
+      "hmrc_records": {
+        "399623006": {
+          "vat": "399623006",
+          "valid": true,
+          "status_slug": "known",
+          "hmrc_name": "WESTERMANS INTERNATIONAL LTD",
+          "hmrc_address": "MIDLAND DISTRIBUTION CENTRE MARKFIELD ROAD GROBY LEICESTER LE6 0FS GB",
+          "raw_snippet": " Valid UK VAT number 399623006 VAT registration details Registered business name WESTERMANS INTERNATIONAL LTD Registered business address MIDLAND DISTRIBUTION CENTRE MARKFIELD ROAD GROBY LEICESTER LE6 0FS GB Search completed on 22 November 2026 at 5:"
+        }
+      }
+    }
+  ],
+  "eori_test": {
+    "vat": "264687169",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "OC MOTORSPORT LTD",
+    "hmrc_address": "7 IVANHURST INDUSTRIAL ESTA BATTLESBRIDGE WICKFORD ESSEX SS11 7QY GB",
+    "raw_snippet": " Valid UK VAT number 264687169 VAT registration details Registered business name OC MOTORSPORT LTD Registered business address 7 IVANHURST INDUSTRIAL ESTA BATTLESBRIDGE WICKFORD ESSEX SS11 7QY GB Search completed on 22 November 2026 at 5:48pm (GMT). "
+  }
+}

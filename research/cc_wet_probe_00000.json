@@ -1,0 +1,219 @@
+{
+  "wet_file": "cc_sample_00000.warc.wet.gz",
+  "elapsed_sec": 3.96,
+  "total_pages": 21463,
+  "uk_pages": 445,
+  "uk_unique_hosts": 415,
+  "uk_vat_raw_regex_pages": 21,
+  "uk_vat_checksum_valid_pages": 20,
+  "uk_gb_explicit_valid_pages": 9,
+  "uk_crn_pages": 52,
+  "uk_both_vat_and_crn_pages": 16,
+  "non_uk_gb_explicit_valid_pages": 13,
+  "non_uk_both_vat_and_crn_pages": 7,
+  "uk_valid_vat_path_buckets": {
+    "other": 19,
+    "homepage": 1
+  },
+  "examples_both": [
+    {
+      "url": "http://touch-base.com/about.html",
+      "vats": [
+        "510721689"
+      ],
+      "crns": [
+        "02170438"
+      ]
+    },
+    {
+      "url": "https://blog.zensoftware.co.uk/2014/12/01/threat-report-apple-users-becoming-1-target-shellshock-bug-ebola/",
+      "vats": [
+        "748852779"
+      ],
+      "crns": [
+        "04097823"
+      ]
+    },
+    {
+      "url": "https://draindepot.co.uk/product/dpm-gas-barriers-10401/110mm-penitration-top-hat-inc-bands-th110",
+      "vats": [
+        "938145311"
+      ],
+      "crns": [
+        "6478686"
+      ]
+    },
+    {
+      "url": "https://exambeacon.com/11-plus/schools/kesteven-grantham-girls-school",
+      "vats": [
+        "264786265"
+      ],
+      "crns": [
+        "09089974"
+      ]
+    },
+    {
+      "url": "https://fenwicks-estates.co.uk/component/users/login?return=aHR0cHM6Ly9mZW53aWNrcy1lc3RhdGVzLmNvLnVrL3Byb3BlcnRpZXMtZm9yLXNhbGUvcHJvcGVydHkvMTI3ODM4ODctcmVkbGFuZHMtbGFuZS1mYXJlaGFt&Itemid=101",
+      "vats": [
+        "811999694",
+        "362314422",
+        "362303331"
+      ],
+      "crns": [
+        "5394595",
+        "12870723"
+      ]
+    },
+    {
+      "url": "https://owltutors.co.uk/tutor/392/",
+      "vats": [
+        "182078794"
+      ],
+      "crns": [
+        "07679444"
+      ]
+    },
+    {
+      "url": "https://rangeandroad.co.uk/vehicle-details/new-can-am-outlander-max-xt-t-700-abs-for-sale-range-road-n225/",
+      "vats": [
+        "465810284"
+      ],
+      "crns": [
+        "15559177"
+      ]
+    },
+    {
+      "url": "https://societymatterscic.com/course/tier-2-strategy-package/",
+      "vats": [
+        "484972535"
+      ],
+      "crns": [
+        "07969715"
+      ]
+    },
+    {
+      "url": "https://www.10outof10.co.uk/acatalog/Chamsys-MagicQ-MQ50----100-055-55801.html",
+      "vats": [
+        "494486005"
+      ],
+      "crns": [
+        "02455157"
+      ]
+    },
+    {
+      "url": "https://www.aliestreet.com/no/occasionwear/item/ASLUNB/Luna-Midi-Dress-(Black).html?src=hpfeat",
+      "vats": [
+        "805767804"
+      ],
+      "crns": [
+        "6893999",
+        "06893999"
+      ]
+    },
+    {
+      "url": "https://www.chards.co.uk/category/buy-bars/a/niue/gold?stock_status=out_of_stock",
+      "vats": [
+        "157071274"
+      ],
+      "crns": [
+        "01378220"
+      ]
+    },
+    {
+      "url": "https://www.cphart.co.uk/dios/",
+      "vats": [
+        "362023393"
+      ],
+      "crns": [
+        "889832"
+      ]
+    },
+    {
+      "url": "https://www.harborough-honey.co.uk/blog/",
+      "vats": [
+        "378630171"
+      ],
+      "crns": [
+        "12355158"
+      ]
+    },
+    {
+      "url": "https://www.jacksonsdevon.co.uk/",
+      "vats": [
+        "407809389"
+      ],
+      "crns": [
+        "13903356"
+      ]
+    },
+    {
+      "url": "https://www.joinrooster.co.uk/car/car-news/the-safest-cars-for-young-drivers-in-2024",
+      "vats": [
+        "480657861"
+      ],
+      "crns": [
+        "13192646",
+        "11796310"
+      ]
+    },
+    {
+      "url": "https://www.thetipsterleague.com/tipper",
+      "vats": [
+        "276427086"
+      ],
+      "crns": [
+        "10679114"
+      ]
+    },
+    {
+      "url": "https://www.westermans.com/blog/mdna/",
+      "vats": [
+        "399623006"
+      ],
+      "crns": [
+        "4945851"
+      ]
+    },
+    {
+      "url": "https://www.westermans.com/quotemehire.aspx?ID=20002&subject=Kemper%20CleanAirTower%20Extraction%20System%20inc%20Air%20Watch%20",
+      "vats": [
+        "399623006"
+      ],
+      "crns": [
+        "4945851"
+      ]
+    }
+  ],
+  "examples_vat_only": [
+    {
+      "url": "https://domson.co.uk/gb/products/g23895",
+      "vats": [
+        "924015849"
+      ]
+    },
+    {
+      "url": "https://domson.co.uk/gb/products/g43208",
+      "vats": [
+        "924015849"
+      ]
+    },
+    {
+      "url": "https://pestcontrol.co.uk/area/PE/Huntingdon/fly-control.php",
+      "vats": [
+        "167474966"
+      ]
+    },
+    {
+      "url": "https://www.salonmanageronline.co.uk/guides/delete-client-record-card/",
+      "vats": [
+        "691316824"
+      ]
+    }
+  ],
+  "examples_invalid_checksum": [
+    [
+      "https://www.pmrtraining.org.uk/event/tree-felling-2-3-3-2-2-2-2/",
+      "909103318"
+    ]
+  ]
+}
