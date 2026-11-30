@@ -1,0 +1,246 @@
+{
+  "00889832": {
+    "crn": "00889832",
+    "psc_names": [
+      "Wolseley Uk Limited",
+      "Charco 2010 Limited"
+    ],
+    "parent_crns": [
+      "00636445",
+      "05991959"
+    ]
+  },
+  "00636445": {
+    "crn": "00636445",
+    "psc_names": [
+      "Wolseley Group Limited",
+      "Ferguson Group Holdco Limited"
+    ],
+    "parent_crns": [
+      "13087930",
+      "05626820"
+    ]
+  },
+  "08930241": {
+    "crn": "08930241",
+    "psc_names": [
+      "Jonas Computing (Uk) Limited"
+    ],
+    "parent_crns": [
+      "05301607"
+    ]
+  },
+  "03327360": {
+    "crn": "03327360",
+    "psc_names": [
+      "Constellation Software Uk Holdco Ltd"
+    ],
+    "parent_crns": [
+      "09206065"
+    ]
+  },
+  "07969715": {
+    "crn": "07969715",
+    "psc_names": [
+      "Citizens Advice Gateshead"
+    ],
+    "parent_crns": [
+      "02631064"
+    ]
+  },
+  "02631064": {
+    "crn": "02631064",
+    "psc_names": [],
+    "parent_crns": []
+  },
+  "13546793": {
+    "crn": "13546793",
+    "psc_names": [
+      "Specialist Health Solutions Limited"
+    ],
+    "parent_crns": [
+      "09261556"
+    ]
+  },
+  "09261556": {
+    "crn": "09261556",
+    "psc_names": [
+      "Mrs Nathalie Fentiman",
+      "Mr Warrick Fentiman",
+      "Mr Daniel Fentiman",
+      "Mr Mark Fentiman"
+    ],
+    "parent_crns": []
+  },
+  "01633646": {
+    "crn": "01633646",
+    "psc_names": [
+      "La International Holdings Limited",
+      "Mr Paul Milan Lukic"
+    ],
+    "parent_crns": [
+      "05153861"
+    ]
+  },
+  "05153861": {
+    "crn": "05153861",
+    "psc_names": [
+      "Mr Paul Milan Lukic"
+    ],
+    "parent_crns": []
+  },
+  "12261569": {
+    "crn": "12261569",
+    "psc_names": [
+      "Pertemps Professional Recruitment Limited"
+    ],
+    "parent_crns": [
+      "10475003"
+    ]
+  },
+  "04881571": {
+    "crn": "04881571",
+    "psc_names": [
+      "Pertemps Network Group Limited",
+      "Mr Timothy Watts"
+    ],
+    "parent_crns": [
+      "07776671"
+    ]
+  },
+  "10475003": {
+    "crn": "10475003",
+    "psc_names": [
+      "Network Ventures Limited"
+    ],
+    "parent_crns": []
+  },
+  "09748445": {
+    "crn": "09748445",
+    "psc_names": [
+      "Shield Environmental Holdings Ltd"
+    ],
+    "parent_crns": [
+      "05938654"
+    ]
+  },
+  "01889657": {
+    "crn": "01889657",
+    "psc_names": [
+      "Shield Environmental Holdings Limited",
+      "Mr Phillip Anthony House"
+    ],
+    "parent_crns": [
+      "05938654"
+    ]
+  },
+  "05938654": {
+    "crn": "05938654",
+    "psc_names": [
+      "Mr Phillip Anthony House"
+    ],
+    "parent_crns": []
+  },
+  "05991959": {
+    "crn": "05991959",
+    "psc_names": [
+      "Cph Holdco Limited",
+      "Mr Kevin Michael Ohle",
+      "Mr. Richard Hugh Reynolds"
+    ],
+    "parent_crns": [
+      "14292412"
+    ]
+  },
+  "13087930": {
+    "crn": "13087930",
+    "psc_names": [
+      "Wolseley Group Holding Limited",
+      "Clifford Chance Nominees No.2 Limited"
+    ],
+    "parent_crns": [
+      "13134776",
+      "11032322"
+    ]
+  },
+  "05626820": {
+    "crn": "05626820",
+    "psc_names": [
+      "Ferguson Uk Holdings Limited"
+    ],
+    "parent_crns": [
+      "00029846"
+    ]
+  },
+  "05301607": {
+    "crn": "05301607",
+    "psc_names": [
+      "Constellation Software Uk Holdco Ltd"
+    ],
+    "parent_crns": [
+      "09206065"
+    ]
+  },
+  "09206065": {
+    "crn": "09206065",
+    "psc_names": [],
+    "parent_crns": []
+  },
+  "07776671": {
+    "crn": "07776671",
+    "psc_names": [
+      "Mr Timothy Watts"
+    ],
+    "parent_crns": []
+  },
+  "01247725": {
+    "crn": "01247725",
+    "psc_names": [
+      "The Banks Group Limited"
+    ],
+    "parent_crns": [
+      "02267400"
+    ]
+  },
+  "02267400": {
+    "crn": "02267400",
+    "psc_names": [
+      "Banks Group Holdings Limited",
+      "Mrs Janice Ann Banks",
+      "Mr Harry James Banks"
+    ],
+    "parent_crns": [
+      "11269831"
+    ]
+  },
+  "01694255": {
+    "crn": "01694255",
+    "psc_names": [
+      "Micron Uk Limited",
+      "Marlins Investments Limited",
+      "Mrs Christina Yvette Wilburn",
+      "Mr Colin Douglas Wilburn"
+    ],
+    "parent_crns": [
+      "13975301",
+      "13907776"
+    ]
+  },
+  "06520013": {
+    "crn": "06520013",
+    "psc_names": [
+      "Mr John Steven Clark"
+    ],
+    "parent_crns": []
+  },
+  "03942728": {
+    "crn": "03942728",
+    "psc_names": [
+      "Building Services Research And Intelligence Association",
+      "Building Services Research And Information Association(The)"
+    ],
+    "parent_crns": [
+      "00632760"
+    ]
+  }
+}

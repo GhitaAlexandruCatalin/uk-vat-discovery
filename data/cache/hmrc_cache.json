@@ -1,0 +1,709 @@
+{
+  "510721689": {
+    "vat": "510721689",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "TOUCH-BASE LTD C/O SSM ACCOUNTANTS LTD",
+    "hmrc_address": "23A CHURCH ROAD POOLE DORSET BH14 8UF GB"
+  },
+  "748852779": {
+    "vat": "748852779",
+    "valid": false,
+    "status_slug": "unknown",
+    "hmrc_name": null,
+    "hmrc_address": null
+  },
+  "938145311": {
+    "vat": "938145311",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "DRAIN DEPOT LTD",
+    "hmrc_address": "UNIT D, THE ALPHA CENTRE CHENEY MANOR INDUSTRIAL EST SWINDON SN2 2QJ GB"
+  },
+  "264786265": {
+    "vat": "264786265",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "EXAM PAPERS PLUS LTD",
+    "hmrc_address": "40 BOWLING GREEN LANE CLERKENWELL LONDON EC1R 0NE GB"
+  },
+  "811999694": {
+    "vat": "811999694",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "FENWICKS ESTATES LIMITED",
+    "hmrc_address": "3 WEST STREET FAREHAM PO16 0BG GB"
+  },
+  "362314422": {
+    "vat": "362314422",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "FENWICKS ESTATES (LEE AND GOSPORT) LTD",
+    "hmrc_address": "114 HIGH STREET LEE-ON-THE-SOLENT HAMPSHIRE PO13 9DA GB"
+  },
+  "362303331": {
+    "vat": "362303331",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "FENWICKS ESTATES (PORTCHESTER) LTD",
+    "hmrc_address": "92 WEST STREET PORTCHESTER FAREHAM HAMPSHIRE PO16 9UQ GB"
+  },
+  "182078794": {
+    "vat": "182078794",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "OWL TUTORS LIMITED",
+    "hmrc_address": "UNIT 2A PLOUGH BREWERY 516 WANDSWORTH ROAD LONDON SW8 3JX GB"
+  },
+  "465810284": {
+    "vat": "465810284",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "RANGE AND ROAD LIMITED",
+    "hmrc_address": "SOUTH BLOCK NEATON BUSINESS PARK NORWICH ROAD WATTON IP25 6JB GB"
+  },
+  "484972535": {
+    "vat": "484972535",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "CITIZENS ADVICE GATESHEAD",
+    "hmrc_address": "THE DAVIDSON BUILDING SWAN STREET GATESHEAD NE8 1BG GB"
+  },
+  "494486005": {
+    "vat": "494486005",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "TEN OUT OF TEN PRODUCTIONS LIMITED",
+    "hmrc_address": "5 METRO BUSINESS CENTRE KANGLEY BRIDGE ROAD SYDENHAM LONDON SE26 5BW GB"
+  },
+  "805767804": {
+    "vat": "805767804",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "TIFFANY ROSE LTD",
+    "hmrc_address": "41 ROUNTON ROAD CHURCH CROOKHAM FLEET GU52 6JH GB"
+  },
+  "157071274": {
+    "vat": "157071274",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "CHARD (1964) LIMITED",
+    "hmrc_address": "32-36 HARROWSIDE BLACKPOOL FY4 1RJ GB"
+  },
+  "362023393": {
+    "vat": "362023393",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "WOLSELEY UK LIMITED",
+    "hmrc_address": "PO BOX 21 BOROUGHBRIDGE ROAD RIPON NORTH YORKSHIRE HG4 1SL GB"
+  },
+  "378630171": {
+    "vat": "378630171",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "MARKET HARBOROUGH HONEY CO. LIMITED",
+    "hmrc_address": "111 NEW UNION STREET COVENTRY CV1 2NT GB"
+  },
+  "407809389": {
+    "vat": "407809389",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "PAUL JACKSON LANDSCAPING & F ENCING LTD",
+    "hmrc_address": "80 WHIPTON VILLAGE ROAD EXETER EX4 8AL GB"
+  },
+  "480657861": {
+    "vat": "480657861",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "ROOSTER TECHNOLOGY LTD",
+    "hmrc_address": "ANNEXE LOWER FARM WHADDON LANE OWSLEBURY WINCHESTER SO21 1JL GB"
+  },
+  "276427086": {
+    "vat": "276427086",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "THE TIPSTER LEAGUE LIMITED",
+    "hmrc_address": "UNIT 3-4 DALTONGATE BUSINES DALTONGATE ULVERSTON LA12 7AJ GB"
+  },
+  "399623006": {
+    "vat": "399623006",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "WESTERMANS INTERNATIONAL LTD",
+    "hmrc_address": "MIDLAND DISTRIBUTION CENTRE MARKFIELD ROAD GROBY LEICESTER LE6 0FS GB"
+  },
+  "264687169": {
+    "vat": "264687169",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "OC MOTORSPORT LTD",
+    "hmrc_address": "7 IVANHURST INDUSTRIAL ESTA BATTLESBRIDGE WICKFORD ESSEX SS11 7QY GB"
+  },
+  "939828072": {
+    "vat": "939828072",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "HPCI MEDIA LIMITED",
+    "hmrc_address": "UNIT 1 ANCHORAGE AVENUE SHREWSBURY BUSINESS PARK SHREWSBURY SY2 6FG GB",
+    "checked_at": "2026-11-22T18:06:08.281188+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "299489275": {
+    "vat": "299489275",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "SAHARA PRESENTATION SYSTEMS LTD",
+    "hmrc_address": "UNIT 4 5 CHURCH MANORWAY ERITH DA8 1DG GB",
+    "checked_at": "2026-11-22T18:06:09.433663+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "924015849": {
+    "vat": "924015849",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "DOMSON LTD",
+    "hmrc_address": "19 WELLINGTON ROAD LONDON E17 6LS GB",
+    "checked_at": "2026-11-22T18:06:10.560292+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "493604431": {
+    "vat": "493604431",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "FUJIKURA EUROPE LIMITED",
+    "hmrc_address": "UNIT 50 BARWELL BUSINESS PARK LEATH CHESSINGTON KT9 2NY GB",
+    "checked_at": "2026-11-22T18:06:11.649847+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "715004579": {
+    "vat": "715004579",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "KTM SPORT MOTORCYCLES UK LTD",
+    "hmrc_address": "NO. 5 BUCKINGHAM ROAD SILVERSTONE PARK TOWCESTER NN12 8TJ GB",
+    "checked_at": "2026-11-22T18:06:12.788665+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "929361208": {
+    "vat": "929361208",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "JUSTPARK PARKING LIMITED",
+    "hmrc_address": "FIRST FLOOR 2 PANCRAS SQUARE (BUILDING LONDON N1C 4AG GB",
+    "checked_at": "2026-11-22T18:06:13.844350+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "167474966": {
+    "vat": "167474966",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "PESTCONTROL.CO.UK (RH) LIMIT ED",
+    "hmrc_address": "41 CRANLEIGH CLOSE SOUTH CROYDON CR2 9LH GB",
+    "checked_at": "2026-11-22T18:06:14.913680+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "691316824": {
+    "vat": "691316824",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "GLADSTONE LIMITED",
+    "hmrc_address": "HITHERCROFT ROAD WALLINGFORD OXON OX10 9BT GB",
+    "checked_at": "2026-11-22T18:06:15.930722+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "753608913": {
+    "vat": "753608913",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "SLATERS NORTH WALES LIMITED",
+    "hmrc_address": "CAERNARFON GARAGE DINAS LLANDWNA GWYNEDD LL54 7YN GB",
+    "checked_at": "2026-11-22T18:06:16.985222+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "242023556": {
+    "vat": "242023556",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "SMG NDT LTD",
+    "hmrc_address": "25 CECIL PASHLEY WAY SHOREHAM AIRPORT SHOREHAM BY SEA BN43 5FF GB",
+    "checked_at": "2026-11-22T18:06:18.035909+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "386557446": {
+    "vat": "386557446",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "THE BEAUTY ROOM (SPALDING) L IMITED",
+    "hmrc_address": "24 HALL PLACE SPALDING PE11 1SG GB",
+    "checked_at": "2026-11-22T18:06:19.071296+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "235677090": {
+    "vat": "235677090",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "VAPE CHOICE LTD",
+    "hmrc_address": "282 PRESTON ROAD HARROW MIDDLESEX HA3 0QA GB",
+    "checked_at": "2026-11-22T18:06:20.129291+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "379481838": {
+    "vat": "379481838",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "UK HISTORY FINDERS LIMITED",
+    "hmrc_address": "9 MORELEIGH GREEN MORELEIGH TOTNES TQ9 7JD GB",
+    "checked_at": "2026-11-22T18:06:21.162572+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "378535707": {
+    "vat": "378535707",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "THE LAKELAND VILLAGE LIMITED",
+    "hmrc_address": "LAKELAND VILLAGE NEWBY BRIDGE ULVERSTON CUMBRIA LA12 8PX GB",
+    "checked_at": "2026-11-22T18:06:22.215485+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "544397814": {
+    "vat": "544397814",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "MICRON EUROPE LIMITED",
+    "hmrc_address": "VENTURE HOUSE 2 ARLINGTON SQUARE DOWNSHIRE WAY BRACKNELL RG12 1WA GB",
+    "checked_at": "2026-11-22T18:09:17.690530+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "119879366": {
+    "vat": "119879366",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "AMY BEECROFT LIMITED",
+    "hmrc_address": "19 NEWTON ROAD LINDFIELD HAYWARDS HEATH WEST SUSSEX RH16 2NB GB",
+    "checked_at": "2026-11-22T18:09:19.269412+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "844283419": {
+    "vat": "844283419",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "CERTAS ENERGY UK LIMITED",
+    "hmrc_address": "TRYST HOUSE GLEN BERVIE BUSINESS PARK LARBERT SCOTLAND FK5 4RB GB",
+    "checked_at": "2026-11-22T18:10:17.411501+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "844278800": {
+    "vat": "844278800",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "PERTEMPS LTD",
+    "hmrc_address": "MERIDEN HALL MAIN ROAD MERIDEN COVENTRY CV7 7PT GB",
+    "checked_at": "2026-11-22T18:10:18.572484+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "491848503": {
+    "vat": "491848503",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "SOFTCAT PLC",
+    "hmrc_address": "SOFTCAT FIELDHOUSE LANE MARLOW BUCKINGHAMSHIRE SL7 1LW GB",
+    "checked_at": "2026-11-22T18:10:19.745257+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "880223831": {
+    "vat": "880223831",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "SHIELD ENVIRONMENTAL SERVICES LIMITED",
+    "hmrc_address": "135 HIGH STREET HANHAM BRISTOL BS15 3QY GB",
+    "checked_at": "2026-11-22T18:10:20.832743+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "844273325": {
+    "vat": "844273325",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "L A INTERNATIONAL HOLDINGS",
+    "hmrc_address": "INTERNATIONAL HOUSE FESTIVAL PARK STOKE-ON-TRENT ST1 5WB GB",
+    "checked_at": "2026-11-22T18:14:41.126135+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "241085532": {
+    "vat": "241085532",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "VERSION 2 LIGHTS LIMITED",
+    "hmrc_address": "THE OLD GRAIN STORE CHILDS COURT FARM ASHAMPSTEAD COMMON READING RG8 8QT GB",
+    "checked_at": "2026-11-22T18:31:54.968991+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "739705601": {
+    "vat": "739705601",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "GLOBAL RESOURCING LTD",
+    "hmrc_address": "THE ARENA BUILDING B WATCHMOOR PARK RIVERSIDE WAY CAMBERLEY GU15 3YL GB",
+    "checked_at": "2026-11-22T18:32:51.600682+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "610762760": {
+    "vat": "610762760",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "PHOENIX HEALTHCARE PRODUCTS LIMITED",
+    "hmrc_address": "UNIT 1, MORRIS COURT PRIVATE ROAD 3 COLWICK INDUSTRIAL ESTATE NOTTINGHAM NG4 2JN GB",
+    "checked_at": "2026-11-22T18:33:14.416386+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "867312903": {
+    "vat": "867312903",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "ECOM TRADING LIMITED",
+    "hmrc_address": "CAPITAL HOUSE, 8TH FLOOR 25 CHAPEL STREET LONDON NW1 5DH GB",
+    "checked_at": "2026-11-22T20:40:27.221138+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "378065958": {
+    "vat": "378065958",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "HELSBY COMMUNITYSPORTS CLUB (OPERATIONS) LIMITED",
+    "hmrc_address": "CALLENDER WAY HELSBY FRODSHAM CHESHIRE WA6 0FX GB",
+    "checked_at": "2026-11-22T20:40:46.979979+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "837876176": {
+    "vat": "837876176",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "POLYMAX LTD",
+    "hmrc_address": "UNIT 520 PROXIMA PARK HOUGHTON AV WATERLOOVILLE PO7 3DU GB",
+    "checked_at": "2026-11-22T20:40:48.061409+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "267755458": {
+    "vat": "267755458",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "IAJ TECHNOLOGIES LIMITED",
+    "hmrc_address": "14 LINVARA TANDRAGEE CRAIGAVON BT62 2GY GB",
+    "checked_at": "2026-11-22T20:46:26.803759+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "121468239": {
+    "vat": "121468239",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "T J CAR SALES LIMITED",
+    "hmrc_address": "T J CAR SALES HERONSTON LANE BRIDGEND CF31 3XX GB",
+    "checked_at": "2026-11-22T20:47:15.041854+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "288085363": {
+    "vat": "288085363",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "AQUA ALLIES LTD",
+    "hmrc_address": "8 MANASTY ROAD ORTON SOUTHGATE PETERBOROUGH CAMBRIDGESHIRE PE2 6UP GB",
+    "checked_at": "2026-11-22T21:30:48+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "807397310": {
+    "vat": "807397310",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "VANDU LANGUAGE SERVICES LIMITED",
+    "hmrc_address": "36 ST NICHOLAS LANE LEWES EAST SUSSEX BN7 2JZ GB",
+    "checked_at": "2026-11-22T21:50:38.930238+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "137523963": {
+    "vat": "137523963",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "AWDRY BAILEY & DOUGLAS LLP",
+    "hmrc_address": "33 ST. JOHNS STREET DEVIZES SN10 1BW GB",
+    "checked_at": "2026-11-24T18:19:17.961196+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "397342854": {
+    "vat": "397342854",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "CELLDERMA LTD",
+    "hmrc_address": "115-117 WINTER ROAD SOUTHSEA PO4 8DS GB",
+    "checked_at": "2026-11-24T18:19:20.697412+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "986464267": {
+    "vat": "986464267",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "FIRST STEP THE HOUSING PARTNERS LTD",
+    "hmrc_address": "UNIT 2 WATERLOO FARM STOTFOLD ROAD ARLESEY BEDFORDSHIRE SG15 6XP GB",
+    "checked_at": "2026-11-24T18:19:23.441948+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "849761475": {
+    "vat": "849761475",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "FRIEDMAN'S LTD",
+    "hmrc_address": "UNIT E 3 TUDOR ROAD ALTRINCHAM BUSINESS PARK ALTRINCHAM CHESHIRE WA14 5RZ GB",
+    "checked_at": "2026-11-24T18:19:26.167486+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "810330978": {
+    "vat": "810330978",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "SHELBOURNE MOTORS LTD",
+    "hmrc_address": "334 TANDRAGEE ROAD PORTADOWN CRAIGAVON COUNTY ANTRIM BT62 3RB GB",
+    "checked_at": "2026-11-24T18:19:28.803805+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "797077669": {
+    "vat": "797077669",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "HALFORDS LTD",
+    "hmrc_address": "ICKNIELD STREET DRIVE REDDITCH B98 0DE GB",
+    "checked_at": "2026-11-24T18:19:31.446758+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "433902409": {
+    "vat": "433902409",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "SPECIALIST HEALTH SOLUTIONS LIMITED",
+    "hmrc_address": "ASHURST HOUSE SOUTHGATE PARK BAKEWELL ROAD PETERBOROUGH PE2 6YS GB",
+    "checked_at": "2026-11-24T18:19:34.110954+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "371541506": {
+    "vat": "371541506",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "NATIONAL RHEUMATOID ARTHRITIS SOCIETY",
+    "hmrc_address": "SUITE 3 BEECHWOOD GROVE BUSINESS PARK WHITE WALTHAM MAIDENHEAD SL6 3LW GB",
+    "checked_at": "2026-11-24T18:19:36.837448+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "791726106": {
+    "vat": "791726106",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "TRAINLINE.COM LIMITED.",
+    "hmrc_address": "1 STONECUTTER STREET LONDON EC4A 4AH GB",
+    "checked_at": "2026-11-24T18:27:54.759545+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "569323614": {
+    "vat": "569323614",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "THE BANKS GROUP LTD",
+    "hmrc_address": "INKERMAN HOUSE ST JOHNS ROAD MEADOWFIELD DURHAM DH7 8XL GB",
+    "checked_at": "2026-11-29T17:57:56.261405+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "611664949": {
+    "vat": "611664949",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "HOUSE-ON-THE-HILL SOFTWARE LIMITED",
+    "hmrc_address": "127 STOCKPORT ROAD MARPLE STOCKPORT CHESHIRE SK6 6AF GB",
+    "checked_at": "2026-11-29T18:03:54.064572+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "460841789": {
+    "vat": "460841789",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "ROBOTT DESIGN CONSULTANCY LT D",
+    "hmrc_address": "48 WARWICK STREET LONDON W1B 5AW GB",
+    "checked_at": "2026-11-29T18:03:56.600208+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "318210830": {
+    "vat": "318210830",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "ANTHOCAN LTD",
+    "hmrc_address": "10 QUEEN STREET PLACE LONDON EC4R 1BE GB",
+    "checked_at": "2026-11-29T18:03:59.137784+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "176170992": {
+    "vat": "176170992",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "ALCHEMY COFFEE LIMITED",
+    "hmrc_address": "UNIT 16, RIVERSIDE BUSINESS LYON ROAD LONDON SW19 2RL GB",
+    "checked_at": "2026-11-29T18:04:01.676800+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "745062246": {
+    "vat": "745062246",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "BUILDING SERVICES RESEARCH A ND INTELLIG ENCE ASSOCIATION",
+    "hmrc_address": "OLD BRACKNELL LANE WEST BRACKNELL BERKSHIRE RG12 7AH GB",
+    "checked_at": "2026-11-29T18:04:04.237354+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "411977195": {
+    "vat": "411977195",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "G.BARNES LTD",
+    "hmrc_address": "4 MEADOWSIDE TREGREHAN MILLS ST. AUSTELL PL25 3TJ GB",
+    "checked_at": "2026-11-29T18:04:06.781597+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "343736493": {
+    "vat": "343736493",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "BECO CARPENTRY LIMITED",
+    "hmrc_address": "29 SALISBURY ROAD LANGTON GREEN TUNBRIDGE WELLS KENT TN3 0ES GB",
+    "checked_at": "2026-11-29T18:04:09.309952+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "141192050": {
+    "vat": "141192050",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "HUMAN MED UK LIMITED",
+    "hmrc_address": "MEADOW COTTAGE HIGHER LANE KERRIDGE MACCLESFIELD SK10 5AR GB",
+    "checked_at": "2026-11-29T18:04:11.852328+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "190108627": {
+    "vat": "190108627",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "KATE JONES CONSULTING LIMITED",
+    "hmrc_address": "AMBER KNOLL WELLINGTON AVENUE VIRGINIA WATER SURREY GU25 4QY GB",
+    "checked_at": "2026-11-29T18:04:14.381439+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "796237779": {
+    "vat": "796237779",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "EMBASSY FREIGHT SERVICES (UK) LTD",
+    "hmrc_address": "UNIT 1 APOLLO BUSINESS PARK PAYCOCKE ROAD BASILDON ESSEX SS14 3NW GB",
+    "checked_at": "2026-11-29T18:04:16.907813+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "376871014": {
+    "vat": "376871014",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "MICRON SEMICONDUCTOR LTD",
+    "hmrc_address": "1 ROYAL BUILDINGS MARLBOROUGH ROAD CHURCHILL INDUSTRIAL ESTATE LANCING SUSSEX BN15 9XX GB",
+    "checked_at": "2026-11-29T18:05:34.541839+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "932547615": {
+    "vat": "932547615",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "C&M RAPID LTD",
+    "hmrc_address": "18 GREEN LANE PADDOCK WOOD TONBRIDGE TN12 6BF GB",
+    "checked_at": "2026-11-29T18:05:37.259588+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "112172171": {
+    "vat": "112172171",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "CENTERPRISE INTL HOLDINGS LTD",
+    "hmrc_address": "CENTERPRISE INTERNATIONAL L LIME TREE WAY HAMPSHIRE INT BUSINESS PARK CHINEHAM RG24 8GQ GB",
+    "checked_at": "2026-11-29T18:21:34.065499+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "481234360": {
+    "vat": "481234360",
+    "valid": false,
+    "status_slug": "unknown",
+    "hmrc_name": null,
+    "hmrc_address": null,
+    "checked_at": "2026-11-29T19:25:24.274546+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "256128994": {
+    "vat": "256128994",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "LONDON CONTEMPORARY DANCE (T HE PLACE) L IMITED",
+    "hmrc_address": "17 DUKES ROAD LONDON WC1H 9PY GB",
+    "checked_at": "2026-11-29T19:25:27.817412+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "586731502": {
+    "vat": "586731502",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "UNIVERSITY OF GREENWICH",
+    "hmrc_address": "FINANCE OFFICE SOUTHWOOD HOUSE AVERY HILL ROAD ELTHAM SE9 2UG GB",
+    "checked_at": "2026-11-29T19:25:30.358518+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "232400420": {
+    "vat": "232400420",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "REED EXHIBITIONS LIMITED",
+    "hmrc_address": "GATEWAY HOUSE 28 THE QUADRANT RICHMOND SURREY TW9 1DN GB",
+    "checked_at": "2026-11-29T19:26:49.682085+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "381693467": {
+    "vat": "381693467",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "TOTAL SKILLS LTD",
+    "hmrc_address": "OFFICE J, ARNOLD BUSINESS C BROOKFIELD ROAD ARNOLD NOTTINGHAM NG5 7ER GB",
+    "checked_at": "2026-11-29T19:26:52.234209+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "273261215": {
+    "vat": "273261215",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "MANAGING GENERAL AGENTS' ASSOCIATION",
+    "hmrc_address": "8TH FLOOR, 1 MINSTER COURT MINCING LANE LONDON EC3R 7AA GB",
+    "checked_at": "2026-11-29T19:26:54.776575+00:00",
+    "checksum_scheme": "mod9755"
+  },
+  "701466364": {
+    "vat": "701466364",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "FORRESTER RESEARCH LIMITED",
+    "hmrc_address": "61 ALDWYCH LONDON WC2B 4AE GB",
+    "checked_at": "2026-11-29T19:26:58.347572+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "574171535": {
+    "vat": "574171535",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "EVOLVE HOUSING + SUPPORT",
+    "hmrc_address": "16-20 KINGSTON ROAD SOUTH WIMBLEDON SW19 1JZ GB",
+    "checked_at": "2026-11-29T19:29:41.015567+00:00",
+    "checksum_scheme": "mod97"
+  },
+  "882235907": {
+    "vat": "882235907",
+    "valid": true,
+    "status_slug": "known",
+    "hmrc_name": "A-TO-E TRAINING AND SOLUTIONS LIMITED",
+    "hmrc_address": "UNIT 2 LYSANDER MEWS LYSANDER GROV LONDON N19 3QP GB",
+    "checked_at": "2026-11-29T19:29:43.565693+00:00",
+    "checksum_scheme": "mod97"
+  }
+}

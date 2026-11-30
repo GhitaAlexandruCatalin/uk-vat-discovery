@@ -1,0 +1,83 @@
+{
+  "ted_records_parsed": 1029,
+  "wikidata_vat_records_parsed": 164,
+  "ror_uk_orgs_parsed": 6118,
+  "net_new_vats_inserted": 273,
+  "ted_vats_added": 160,
+  "wikidata_vats_added": 113,
+  "net_new_domains_inserted": 1543,
+  "ted_domains_seen": 203,
+  "ror_domains_seen": 2134,
+  "total_active_ch_companies_with_registry_vat": 19602,
+  "vat_registry_breakdown": {
+    "PEPPOL_EXACT_NAME": 18851,
+    "PEPPOL_EXPLICIT_CRN": 5,
+    "PEPPOL_GB_CRN": 46,
+    "PEPPOL_PREV_NAME": 427,
+    "TED_EXACT_NAME": 152,
+    "TED_NAME_AND_POSTCODE": 5,
+    "TED_PREV_NAME": 3,
+    "WIKIDATA_P3608": 113
+  },
+  "total_active_ch_companies_with_domain_bridge": 31666,
+  "domain_bridge_breakdown": {
+    "charity_commission_ogl": 25107,
+    "find_a_tender_ogl": 503,
+    "openpeppol_directory": 25,
+    "ror_cc0": 1351,
+    "ted_eforms_ogl": 191,
+    "wikidata_p2622": 4489
+  },
+  "exp_b_registry_hits": 2,
+  "exp_c_registry_hits": {
+    "SC114142": [
+      "481234360",
+      "Bell Decorating Group Ltd",
+      "",
+      "PEPPOL_PREV_NAME"
+    ]
+  },
+  "hmrc_audit_net_new": [
+    {
+      "company_number": "00678540",
+      "ch_name": "REED EXHIBITIONS LIMITED",
+      "source_method": "TED_EXACT_NAME",
+      "vat": "232400420",
+      "hmrc_valid": true,
+      "hmrc_name": "REED EXHIBITIONS LIMITED",
+      "match_class": "EXACT_MATCH",
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "13304241",
+      "ch_name": "TOTAL SKILLS LTD",
+      "source_method": "WIKIDATA_P3608",
+      "vat": "381693467",
+      "hmrc_valid": true,
+      "hmrc_name": "TOTAL SKILLS LTD",
+      "match_class": "EXACT_MATCH",
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "07378522",
+      "ch_name": "MANAGING GENERAL AGENTS' ASSOCIATION",
+      "source_method": "WIKIDATA_P3608",
+      "vat": "273261215",
+      "hmrc_valid": true,
+      "hmrc_name": "MANAGING GENERAL AGENTS' ASSOCIATION",
+      "match_class": "EXACT_MATCH",
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "03400112",
+      "ch_name": "FORRESTER RESEARCH LIMITED",
+      "source_method": "TED_EXACT_NAME",
+      "vat": "701466364",
+      "hmrc_valid": true,
+      "hmrc_name": "FORRESTER RESEARCH LIMITED",
+      "match_class": "EXACT_MATCH",
+      "is_positive_assignment": true
+    }
+  ],
+  "elapsed_sec": 43.67
+}

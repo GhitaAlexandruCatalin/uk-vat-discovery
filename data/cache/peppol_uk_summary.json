@@ -1,0 +1,208 @@
+{
+  "global_peppol_rows_scanned": 9964287,
+  "uk_filtered_rows": 23713,
+  "unique_checksum_valid_uk_vats_in_peppol": 22727,
+  "active_ch_companies_linked_with_vat": 19329,
+  "peppol_link_methods": {
+    "PEPPOL_EXACT_NAME": 18851,
+    "PEPPOL_EXPLICIT_CRN": 5,
+    "PEPPOL_GB_CRN": 46,
+    "PEPPOL_PREV_NAME": 427
+  },
+  "new_hop1_domains_added_to_bridge": 2,
+  "exp_b_150_peppol_hits": {
+    "01694255": [
+      "376871014",
+      "MICRON SEMICONDUCTOR LTD",
+      "",
+      "PEPPOL_EXACT_NAME"
+    ],
+    "06520013": [
+      "932547615",
+      "C&M RAPID LTD",
+      "",
+      "PEPPOL_EXACT_NAME"
+    ]
+  },
+  "exp_c_60_peppol_hits": {
+    "SC114142": [
+      "481234360",
+      "Bell Decorating Group Ltd",
+      "",
+      "PEPPOL_PREV_NAME"
+    ]
+  },
+  "hmrc_live_sample_size": 13,
+  "hmrc_live_valid_count": 12,
+  "hmrc_live_positive_entity_match_count": 12,
+  "hmrc_sample_audit": [
+    {
+      "company_number": "02790771",
+      "ch_name": "HOUSE-ON-THE-HILL SOFTWARE LIMITED",
+      "peppol_name": "House-on-the-Hill Software Ltd",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "611664949",
+      "hmrc_valid": true,
+      "hmrc_name": "HOUSE-ON-THE-HILL SOFTWARE LIMITED",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "14854841",
+      "ch_name": "ROBOTT DESIGN CONSULTANCY LTD",
+      "peppol_name": "ROBOTT DESIGN CONSULTANCY LT D",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "460841789",
+      "hmrc_valid": true,
+      "hmrc_name": "ROBOTT DESIGN CONSULTANCY LT D",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "11692174",
+      "ch_name": "ANTHOCAN LTD",
+      "peppol_name": "ANTHOCAN LTD",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "318210830",
+      "hmrc_valid": true,
+      "hmrc_name": "ANTHOCAN LTD",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "08056122",
+      "ch_name": "ALCHEMY COFFEE LIMITED",
+      "peppol_name": "ALCHEMY COFFEE LIMITED",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "176170992",
+      "hmrc_valid": true,
+      "hmrc_name": "ALCHEMY COFFEE LIMITED",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "03942728",
+      "ch_name": "BSRIA LIMITED",
+      "peppol_name": "BSRIA Limited",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "745062246",
+      "hmrc_valid": true,
+      "hmrc_name": "BUILDING SERVICES RESEARCH A ND INTELLIG ENCE ASSOCIATION",
+      "match_class": "VAT_GROUP_OR_PARENT_MATCH",
+      "name_score": 24.2,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "14101149",
+      "ch_name": "G.BARNES LTD",
+      "peppol_name": "G.BARNES LTD",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "411977195",
+      "hmrc_valid": true,
+      "hmrc_name": "G.BARNES LTD",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "11922734",
+      "ch_name": "BECO CARPENTRY LIMITED",
+      "peppol_name": "BECO CARPENTRY LIMITED",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "343736493",
+      "hmrc_valid": true,
+      "hmrc_name": "BECO CARPENTRY LIMITED",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "08102871",
+      "ch_name": "HUMAN MED UK LIMITED",
+      "peppol_name": "HumanMed UK",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "141192050",
+      "hmrc_valid": true,
+      "hmrc_name": "HUMAN MED UK LIMITED",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "09113408",
+      "ch_name": "KATE JONES CONSULTING LIMITED",
+      "peppol_name": "KATE JONES CONSULTING LIMITED",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "190108627",
+      "hmrc_valid": true,
+      "hmrc_name": "KATE JONES CONSULTING LIMITED",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "02960324",
+      "ch_name": "EMBASSY FREIGHT SERVICES (UK) LIMITED",
+      "peppol_name": "Embassy Freight Services (UK) Ltd",
+      "link_method": "PEPPOL_EXACT_NAME",
+      "vat": "796237779",
+      "hmrc_valid": true,
+      "hmrc_name": "EMBASSY FREIGHT SERVICES (UK) LTD",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "SC114142",
+      "ch_name": "BELL GROUP LTD",
+      "peppol_name": "Bell Decorating Group Ltd",
+      "link_method": "PEPPOL_PREV_NAME",
+      "vat": "481234360",
+      "hmrc_valid": false,
+      "hmrc_name": null,
+      "match_class": "HMRC_INVALID",
+      "name_score": 0.0,
+      "is_positive_assignment": false
+    },
+    {
+      "company_number": "00883094",
+      "ch_name": "LONDON CONTEMPORARY DANCE (THE PLACE) LIMITED",
+      "peppol_name": "CONTEMPORARY DANCE TRUST LIMITED",
+      "link_method": "PEPPOL_GB_CRN",
+      "vat": "256128994",
+      "hmrc_valid": true,
+      "hmrc_name": "LONDON CONTEMPORARY DANCE (T HE PLACE) L IMITED",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    },
+    {
+      "company_number": "00986729",
+      "ch_name": "LONDON AND SOUTH EAST UNIVERSITY GROUP",
+      "peppol_name": "University Of Greenwich",
+      "link_method": "PEPPOL_PREV_NAME",
+      "vat": "586731502",
+      "hmrc_valid": true,
+      "hmrc_name": "UNIVERSITY OF GREENWICH",
+      "match_class": "EXACT_MATCH",
+      "name_score": 100.0,
+      "is_positive_assignment": true
+    }
+  ],
+  "elapsed_sec": 14.96,
+  "total_active_ch_companies_in_registry_vats_table": 19602,
+  "registry_vat_link_methods": {
+    "PEPPOL_EXACT_NAME": 18851,
+    "PEPPOL_EXPLICIT_CRN": 5,
+    "PEPPOL_GB_CRN": 46,
+    "PEPPOL_PREV_NAME": 427,
+    "TED_EXACT_NAME": 152,
+    "TED_NAME_AND_POSTCODE": 5,
+    "TED_PREV_NAME": 3,
+    "WIKIDATA_P3608": 113
+  }
+}

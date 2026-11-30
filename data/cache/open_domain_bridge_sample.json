@@ -1,0 +1,30 @@
+{
+  "total_bridge_mappings": 33702,
+  "active_ch_matched": 31666,
+  "active_by_source": {
+    "charity_commission_ogl": 25107,
+    "find_a_tender_ogl": 503,
+    "openpeppol_directory": 25,
+    "ror_cc0": 1351,
+    "ted_eforms_ogl": 191,
+    "wikidata_p2622": 4489
+  },
+  "sample_and_demo_entries": {
+    "08372099": {
+      "domain": "thecct.org.uk",
+      "source": "charity_commission_ogl"
+    },
+    "00445790": {
+      "domain": "tescoplc.com",
+      "source": "wikidata_p2622"
+    },
+    "02174990": {
+      "domain": "softcat.com",
+      "source": "find_a_tender_ogl"
+    },
+    "07127101": {
+      "domain": "nras.org.uk",
+      "source": "charity_commission_ogl"
+    }
+  }
+}

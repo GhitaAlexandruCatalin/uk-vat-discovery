@@ -1,0 +1,61 @@
+company_number,company_name,accounts_category,postcode,email_domain,slug_would_guess,reachable,final_url,pages_fetched,pdfs_fetched,identity_tier,vat_candidates_count,chosen_vat,chosen_method,hmrc_valid,hmrc_name,match_class,name_score,psc_verified,psc_relationship,confidence_score,quality_grade,verified_positive,combined_verified_positive
+06926458,SFJ AWARDS LIMITED,SMALL,BS2 0JJ,wdtrust.org.uk,False,True,https://www.wdtrust.org.uk/,6,1,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+12837442,DEVONSHIRE ARCHITECTS LIMITED,TOTAL EXEMPTION FULL,MK14 6LY,devonshirearchitects.co.uk,True,True,https://www.devonshirearchitects.co.uk/,3,0,TIER3_NAME_TOWN,0,,,,,,0.0,False,,0.0,,False,False
+01987699,FELTHAM CONSTRUCTION LIMITED,FULL,RG14 1LA,felthamconstruction.co.uk,True,True,https://www.felthamgroupltd.co.uk/,5,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+07892631,KAAMIL EDUCATION LTD,TOTAL EXEMPTION FULL,N7 7PH,daryelcare.co.uk,False,True,https://daryelcare.co.uk/,7,0,TIER4_COLLISION,0,,,,,,0.0,False,,0.0,,False,False
+03275303,TRANE UK LIMITED,FULL,RG22 4LT,trane.com,True,True,https://www.trane.com/index.html,2,0,TIER4_COLLISION,0,,,,,,0.0,False,,0.0,,False,False
+09714903,XALIENT HOLDINGS LIMITED,GROUP,WA14 2DT,xalient.com,True,True,https://xalient.com/,7,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+01956748,ABP MARINE ENVIRONMENTAL RESEARCH LIMITED,FULL,WC2E 9ES,abpmer.co.uk,False,True,https://www.abpmer.co.uk/,8,1,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+03887962,BABCOCK AEROSPACE LIMITED,FULL,W1U 1QX,babcockinternational.com,False,True,https://www.babcockinternational.com/,9,2,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+03049649,THE STATIONERY OFFICE LIMITED,AUDIT EXEMPTION SUBSIDIARY,NR7 0HR,tso.co.uk,False,True,https://www.tso.co.uk:443/,7,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+05728557,WATTS GROUP LIMITED,MEDIUM,EC3N 4TH,watts.co.uk,True,True,https://www.watts.co.uk/,9,2,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+02887128,FISHER & PAYKEL HEALTHCARE LIMITED,FULL,SL6 7BU,fphcare.co.uk,False,True,https://www.fphcare.com/us/,5,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+00610201,COSTAIN LIMITED,FULL,EC3A 8BE,costain.com,True,False,,0,0,UNREACHABLE,0,,,,,,0.0,False,,0.0,,False,False
+13589704,WORKFORCE MANAGEMENT SOFTWARE LIMITED,FULL,WC2N 6DF,advt-group.com,False,True,https://advt-group.com/,7,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+08774028,CAYSH ENTERPRISE CIC,AUDIT EXEMPTION SUBSIDIARY,CR0 4WF,caysh.org,False,True,https://www.caysh.org/,4,0,TIER4_COLLISION,0,,,,,,0.0,False,,0.0,,False,False
+04796537,EVOLVE HOUSING + SUPPORT,FULL,SW19 1JZ,evolvehousing.org.uk,False,True,https://www.evolvehousing.org.uk/,6,1,TIER1_CRN,1,574171535,vat_context,True,EVOLVE HOUSING + SUPPORT,EXACT_MATCH,100.0,False,,1.0,A_EXACT_STATUTORY,True,True
+07804221,SCRUMCONNECT LIMITED,MEDIUM,TW18 4NL,scrumconnect.com,True,True,https://www.scrumconnect.com/,7,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+03438874,VERSION 1 SOLUTIONS LIMITED,FULL,B2 5DB,version1.com,True,True,https://www.version1.com/,7,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+00252567,GE MEDICAL SYSTEMS LIMITED,FULL,HP8 4SP,gehealthcare.com,False,True,https://www.gehealthcare.com/en-us,9,2,TIER4_COLLISION,0,,,,,,0.0,False,,0.0,,False,False
+05754722,A-TO-E TRAINING AND SOLUTIONS LTD,TOTAL EXEMPTION FULL,N19 3QP,a-ets.co.uk,False,True,https://www.a-ets.com/,7,0,TIER1_CRN,1,882235907,vat_context,True,A-TO-E TRAINING AND SOLUTIONS LIMITED,EXACT_MATCH,100.0,False,,1.0,A_EXACT_STATUTORY,True,True
+02569386,AMETEK (GB) LIMITED,FULL,LE4 9JD,ametek.com,True,False,,0,0,UNREACHABLE,0,,,,,,0.0,False,,0.0,,False,False
+CE005376,ACTION TOGETHER CIO,NO ACCOUNTS FILED,,actiontogether.org.uk,False,True,https://www.actiontogether.org.uk/,7,0,TIER4_COLLISION,0,,,,,,0.0,False,,0.0,,False,False
+04168225,CERTAS ENERGY UK LIMITED,FULL,WA3 6GR,certasenergy.co.uk,True,True,https://certasenergy.co.uk/,7,0,TIER1_CRN,1,844283419,vat_context,True,CERTAS ENERGY UK LIMITED,EXACT_MATCH,100.0,False,,0.97,A_EXACT_STATUTORY,True,True
+12261569,EQUINOX PROFESSIONAL CONSULTANCY LIMITED,SMALL,CV7 7PT,equinoxconsultancy.co.uk,False,True,https://www.equinoxconsultancy.co.uk/,7,0,TIER2_POSTCODE,1,844278800,vat_context,True,PERTEMPS LTD,AMBIGUOUS_MULTI_ENTITY,33.3,True,PSC_BRAND_GROUP:10475003,0.0,C_GROUP_SIBLING_HOLD,False,False
+02563160,ALT BERG LIMITED,TOTAL EXEMPTION FULL,DL10 4TG,altberg.co.uk,True,True,https://altberg.co.uk/,9,2,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+02174990,SOFTCAT PLC,GROUP,SL7 1LW,softcat.com,True,True,https://softcat.com/,7,0,TIER1_CRN,1,491848503,explicit_gb,True,SOFTCAT PLC,EXACT_MATCH,100.0,False,,1.0,A_EXACT_STATUTORY,True,True
+SC114142,BELL GROUP LTD,FULL,ML6 9BG,bellgroup.co.uk,True,True,https://www.bellgroup.co.uk/,7,0,TIER3_NAME_TOWN,1,,,,,,0.0,False,,0.0,,False,False
+10427303,HARMONY FIRE LIMITED,FULL,BA20 2SU,harmonyfire.com,True,True,https://harmonyfire.com/,7,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+03441080,CORGI HOSIERY LIMITED,SMALL,SA18 3DS,corgi-socks.com,False,True,http://corgi-socks.com/,1,0,TIER4_COLLISION,0,,,,,,0.0,False,,0.0,,False,False
+02880501,SOCOTEC UK LIMITED,FULL,DE15 0YZ,socotec.com,True,False,,0,0,UNREACHABLE,0,,,,,,0.0,False,,0.0,,False,False
+09490223,GREATER TOGETHER MANCHESTER,TOTAL EXEMPTION FULL,BL9 0ND,greatertogethermanchester.org,False,True,https://www.greatertogethermanchester.org/,5,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+11815511,SPECTRUM WELLNESS UK LTD,FULL,M1 1DB,spectrum.life,False,True,https://www.spectrum.life/,7,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+11115771,EASEFIX LTD,TOTAL EXEMPTION FULL,W1W 5PF,easefix.com,True,True,https://www.easefix.com/,7,0,TIER4_COLLISION,0,,,,,,0.0,False,,0.0,,False,False
+07058753,A&R SERVICES (ESW) LIMITED,TOTAL EXEMPTION FULL,BS3 2UN,ar-services.co.uk,False,True,https://ar-services.co.uk/,3,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+09748445,SHIELD MECHANICAL ELECTRICAL & FACILITIES SERVICES LTD,FULL,BS15 3QY,shieldservicesgroup.com,False,True,https://shieldservicesgroup.com/,7,0,TIER2_POSTCODE,1,880223831,vat_context,True,SHIELD ENVIRONMENTAL SERVICES LIMITED,AMBIGUOUS_MULTI_ENTITY,71.8,True,COMMON_PSC_PARENT:05938654,0.0,C_GROUP_SIBLING_HOLD,False,False
+03546919,MLG UK LIMITED,TOTAL EXEMPTION FULL,BS37 5NG,mlguk.net,False,True,https://www.mlggroup.co.uk/,7,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+01633646,L.A. INTERNATIONAL COMPUTER CONSULTANTS LIMITED,FULL,ST1 5UB,lainternational.com,False,True,https://www.lainternational.com/,7,0,TIER1_CRN,1,844273325,vat_context,True,L A INTERNATIONAL HOLDINGS,VAT_GROUP_OR_PARENT_MATCH,68.8,True,DIRECT_PSC_PARENT:05153861,0.95,A_PSC_GROUP_VERIFIED,True,True
+00943935,CAPGEMINI UK PLC,FULL,EC4V 4HN,capgemini.com,True,True,https://www.capgemini.com/,7,0,TIER3_NAME_TOWN,0,,,,,,0.0,False,,0.0,,False,False
+SC357435,GLOBALLOGIC CORP. UK LTD.,FULL,G1 2EU,globallogic.com,True,False,,0,0,UNREACHABLE,0,,,,,,0.0,False,,0.0,,False,False
+01879370,LRQA LIMITED,AUDIT EXEMPTION SUBSIDIARY,B37 7ES,lrqa.com,True,False,,0,0,UNREACHABLE,0,,,,,,0.0,False,,0.0,,False,False
+05055685,CSA (SERVICES) LTD,SMALL,NE13 9BA,csa-uk.com,False,True,https://www.csa-uk.com/,7,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+OC418271,ASPIRE CP LLP,TOTAL EXEMPTION FULL,WC1A 2SN,aspirecp.com,True,True,https://aspiredm.com/aspiredm/aspirecp-compulsory-purchase-advisers/,5,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+00414220,PA CONSULTING SERVICES LIMITED,FULL,SW1E 5DN,paconsulting.com,False,True,https://www.paconsulting.com/,7,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+03513906,THE HUMAN SUPPORT GROUP LIMITED,TOTAL EXEMPTION FULL,NG7 2SZ,candchealthcare.co.uk,False,True,https://candchealthcare.co.uk/,7,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+10120396,VERSION 2 LIGHTS LIMITED,TOTAL EXEMPTION FULL,RG8 8QT,v2lights.co.uk,False,True,https://v2lights.co.uk/,3,0,TIER1_CRN,1,241085532,explicit_gb,True,VERSION 2 LIGHTS LIMITED,EXACT_MATCH,100.0,False,,1.0,A_EXACT_STATUTORY,True,True
+IP19059R,SANCTUARY HOUSING ASSOCIATION,NO ACCOUNTS FILED,,sanctuary.co.uk,False,True,https://www.sanctuary.co.uk/,8,1,TIER4_COLLISION,0,,,,,,0.0,False,,0.0,,False,False
+06329855,PREMIER BUSINESS AUDIO LIMITED,TOTAL EXEMPTION FULL,RG28 7PF,premiercx.co.uk,False,True,https://www.premiercx.co.uk/,7,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+03390805,GLOBAL RESOURCING LTD,TOTAL EXEMPTION FULL,GU15 3YL,global-resourcing.com,True,True,https://www.global-resourcing.com/,6,0,TIER1_CRN,1,739705601,vat_context,True,GLOBAL RESOURCING LTD,EXACT_MATCH,100.0,False,,1.0,A_EXACT_STATUTORY,True,True
+02859620,NORTH EAST AUTISM SOCIETY,FULL,DH2 1AN,ne-as.org.uk,False,True,https://www.ne-as.org.uk/,9,2,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+01999032,JOHN MARTIN-HOYES LIMITED,SMALL,LN6 3JZ,johnmartin-hoyes.co.uk,False,True,https://www.johnmartin-hoyes.co.uk/,7,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+02915112,VIMPEX LIMITED,TOTAL EXEMPTION FULL,SS3 0PJ,vimpex.co.uk,True,True,https://www.vimpex.co.uk/,7,0,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+04552007,PHOENIX HEALTHCARE PRODUCTS LIMITED,TOTAL EXEMPTION FULL,NG4 2JN,physiosupplies.co.uk,False,True,https://physiosupplies.co.uk/,6,0,TIER1_CRN,1,610762760,explicit_gb,True,PHOENIX HEALTHCARE PRODUCTS LIMITED,EXACT_MATCH,100.0,False,,1.0,A_EXACT_STATUTORY,True,True
+13141201,KYNDRYL UK LIMITED,FULL,EC2M 2AT,kyndryl.com,True,True,https://www.kyndryl.com/us/en,7,0,TIER3_NAME_TOWN,0,,,,,,0.0,False,,0.0,,False,False
+01061914,BIOMERIEUX UK LIMITED,FULL,RG24 8GU,biomerieux.com,True,True,https://www.biomerieux.com/,7,0,TIER3_NAME_TOWN,0,,,,,,0.0,False,,0.0,,False,False
+09567186,SIEMENS HEALTHCARE LIMITED,FULL,GU15 3YL,siemens-healthineers.com,False,True,https://www.siemens-healthineers.com,7,0,TIER3_NAME_TOWN,0,,,,,,0.0,False,,0.0,,False,False
+04530717,UK INDEPENDENT MEDICAL SERVICES LIMITED,AUDIT EXEMPTION SUBSIDIARY,DH4 5RA,ukim-oh.com,False,True,https://www.ukim-oh.com/,8,1,TIER1_CRN,0,,,,,,0.0,False,,0.0,,False,False
+07313690,AQUA ALLIES LTD,TOTAL EXEMPTION FULL,PE2 6UP,aqua-allies.co.uk,True,True,https://www.aqua-allies.co.uk/,3,0,TIER1_CRN,1,288085363,vat_context,True,AQUA ALLIES LTD,EXACT_MATCH,100.0,False,,1.0,A_EXACT_STATUTORY,True,True
+02554373,MUNRO BUILDING SERVICES LIMITED,FULL,DE56 2BW,munroservices.co.uk,False,True,https://munroservices.co.uk/,1,0,TIER4_COLLISION,0,,,,,,0.0,False,,0.0,,False,False
+09340464,SUPREME LINGUISTIC SERVICES LTD,TOTAL EXEMPTION FULL,B42 1DY,premiumlinguisticservices.com,False,True,https://www.premiumlinguisticservices.com/,7,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False
+04545688,VANDU LANGUAGE SERVICES LIMITED,UNAUDITED ABRIDGED,BN7 2JZ,vandu.co.uk,False,True,https://vandu.co.uk/,6,0,TIER1_CRN,1,807397310,vat_context,True,VANDU LANGUAGE SERVICES LIMITED,EXACT_MATCH,100.0,False,,1.0,A_EXACT_STATUTORY,True,True
+05551907,THEBIGWORD GROUP LIMITED,FULL,LS11 0PA,thebigword.com,True,True,https://en-gb.thebigword.com/,7,0,TIER2_POSTCODE,0,,,,,,0.0,False,,0.0,,False,False

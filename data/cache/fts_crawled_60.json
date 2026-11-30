@@ -1,0 +1,2915 @@
+[
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "06926458",
+      "company_name": "SFJ AWARDS LIMITED",
+      "norm_name": "SFJAWARDSLTD",
+      "postcode": "BS2 0JJ",
+      "addr1": "VERTIGO",
+      "post_town": "BRISTOL",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "SMALL",
+      "incorporation_date": "06/06/2009",
+      "sic1": "85590 - Other education n.e.c.",
+      "mort_charges": 0,
+      "prev_name1": "SKILLS FOR JUSTICE (ENTERPRISES) LIMITED",
+      "email_domain": "wdtrust.org.uk",
+      "fts_name": "SFJ Awards Ltd"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.wdtrust.org.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.wdtrust.org.uk/",
+        "https://www.wdtrust.org.uk/governance/",
+        "https://www.wdtrust.org.uk/privacy-policy/",
+        "https://www.wdtrust.org.uk/contact/",
+        "https://www.wdtrust.org.uk/about-us/",
+        "https://www.wdtrust.org.uk/content/uploads/2025/09/Carbon-Reduction-Plan-27-March.pdf"
+      ],
+      "pdfs_fetched": 1,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "07333911"
+      ],
+      "conflicting_crns": [
+        "07333911"
+      ],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "12837442",
+      "company_name": "DEVONSHIRE ARCHITECTS LIMITED",
+      "norm_name": "DEVONSHIREARCHITECTSLTD",
+      "postcode": "MK14 6LY",
+      "addr1": "17 ROCKINGHAM DRIVE",
+      "post_town": "MILTON KEYNES",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "25/08/2020",
+      "sic1": "82990 - Other business support service activities n.e.c.",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "devonshirearchitects.co.uk",
+      "fts_name": "DEVONSHIRE ARCHITECTS LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.devonshirearchitects.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.devonshirearchitects.co.uk/",
+        "https://www.devonshirearchitects.co.uk/about",
+        "https://www.devonshirearchitects.co.uk/contact"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER3_NAME_TOWN",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "01987699",
+      "company_name": "FELTHAM CONSTRUCTION LIMITED",
+      "norm_name": "FELTHAMCONSTRUCTIONLTD",
+      "postcode": "RG14 1LA",
+      "addr1": "FELTHAM HOUSE, 42, LONDON ROAD",
+      "post_town": "BERKSHIRE",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "10/02/1986",
+      "sic1": "41201 - Construction of commercial buildings",
+      "mort_charges": 59,
+      "prev_name1": "",
+      "email_domain": "felthamconstruction.co.uk",
+      "fts_name": "FELTHAM CONSTRUCTION LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.felthamgroupltd.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.felthamgroupltd.co.uk/",
+        "https://www.felthamgroupltd.co.uk/cookie-policy/",
+        "https://www.felthamgroupltd.co.uk/company-policies/",
+        "https://www.felthamgroupltd.co.uk/about/",
+        "https://www.felthamgroupltd.co.uk/contact/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "07892631",
+      "company_name": "KAAMIL EDUCATION LTD",
+      "norm_name": "KAAMILEDUCATIONLTD",
+      "postcode": "N7 7PH",
+      "addr1": "108 REGENT STUDIOS",
+      "post_town": "LONDON",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "28/12/2011",
+      "sic1": "85100 - Pre-primary education",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "daryelcare.co.uk",
+      "fts_name": "KAAMIL EDUCATION LTD"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://daryelcare.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://daryelcare.co.uk/",
+        "https://daryelcare.co.uk/contact",
+        "https://daryelcare.co.uk/contact-us",
+        "https://daryelcare.co.uk/terms",
+        "https://daryelcare.co.uk/terms-and-conditions",
+        "https://daryelcare.co.uk/terms-of-use",
+        "https://daryelcare.co.uk/privacy-policy"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER4_COLLISION",
+      "identity_verified": false,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": false,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "03275303",
+      "company_name": "TRANE UK LIMITED",
+      "norm_name": "TRANEUKLTD",
+      "postcode": "RG22 4LT",
+      "addr1": "LAWRENCE HOUSE, VIABLES INDUSTRIAL ESTATE",
+      "post_town": "BASINGSTOKE",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "07/11/1996",
+      "sic1": "82990 - Other business support service activities n.e.c.",
+      "mort_charges": 0,
+      "prev_name1": "INGERSOLL-RAND UK LIMITED",
+      "email_domain": "trane.com",
+      "fts_name": "Trane UK Limited"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.trane.com/index.html",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.trane.com/index.html",
+        "https://www.trane.com/commercial/north-america/us/en/contact-us/locate-sales-offices.html"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER4_COLLISION",
+      "identity_verified": false,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "09714903",
+      "company_name": "XALIENT HOLDINGS LIMITED",
+      "norm_name": "XALIENTHOLDINGSLTD",
+      "postcode": "WA14 2DT",
+      "addr1": "3RD FLOOR",
+      "post_town": "ALTRINCHAM",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "GROUP",
+      "incorporation_date": "03/08/2015",
+      "sic1": "62090 - Other information technology service activities",
+      "mort_charges": 6,
+      "prev_name1": "XALIENT LIMITED",
+      "email_domain": "xalient.com",
+      "fts_name": "XALIENT HOLDINGS LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://xalient.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://xalient.com/",
+        "https://xalient.com/terms-and-conditions/",
+        "https://xalient.com/kelloggs_boosts_innovation/",
+        "https://xalient.com/privacy-policy/",
+        "https://xalient.com/modern-slavery/",
+        "https://xalient.com/acceptable-use-policy/",
+        "https://xalient.com/contact-us/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "tls13_retried": true,
+    "rec": {
+      "company_number": "01956748",
+      "company_name": "ABP MARINE ENVIRONMENTAL RESEARCH LIMITED",
+      "norm_name": "ABPMARINEENVIRONMENTALRESEARCHLTD",
+      "postcode": "WC2E 9ES",
+      "addr1": "25 BEDFORD STREET",
+      "post_town": "LONDON",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "11/11/1985",
+      "sic1": "72190 - Other research and experimental development on natural sciences and engineering",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "abpmer.co.uk",
+      "fts_name": "ABP MARINE ENVIRONMENTAL RESEARCH LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.abpmer.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.abpmer.co.uk/",
+        "https://www.abpmer.co.uk/terms-of-use",
+        "https://www.abpmer.co.uk/sectors/marine-conservation",
+        "https://www.abpmer.co.uk/cookie-policy",
+        "https://www.abpmer.co.uk/privacy-notice",
+        "https://www.abpmer.co.uk/services/policy-support",
+        "https://www.abpmer.co.uk/who-we-are",
+        "https://www.abpmer.co.uk/media/xyfp4aoo/abpmer-privacy-policy-20nov26.pdf"
+      ],
+      "pdfs_fetched": 1,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": false,
+      "postcode_company_count": 0,
+      "shared_postcode_blocked": false,
+      "name_on_page": true,
+      "prev_name_on_page": false,
+      "page_crns": [
+        "01956748"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "03887962",
+      "company_name": "BABCOCK AEROSPACE LIMITED",
+      "norm_name": "BABCOCKAEROSPACELTD",
+      "postcode": "W1U 1QX",
+      "addr1": "33 WIGMORE STREET",
+      "post_town": "LONDON",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "03/12/1999",
+      "sic1": "84110 - General public administration activities",
+      "mort_charges": 1,
+      "prev_name1": "VT AEROSPACE LIMITED",
+      "email_domain": "babcockinternational.com",
+      "fts_name": "Babcock Aerospace Ltd"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.babcockinternational.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.babcockinternational.com/",
+        "https://www.babcockinternational.com/terms/",
+        "https://www.babcockinternational.com/privacy/",
+        "https://www.babcockinternational.com/who-we-are/leadership-and-governance/",
+        "https://www.babcockinternational.com/sustainability/esg-policies-and-statements/",
+        "https://www.babcockinternational.com/who-we-are/leadership-and-governance/board-committees/",
+        "https://www.babcockinternational.com/sustainability/modern-slavery-transparency-statements/",
+        "https://www.babcockinternational.com/wp-content/uploads/2026/08/Babcock-Whistleblowing-Policy.pdf",
+        "https://www.babcockinternational.com/wp-content/uploads/2026/10/Anti-Bribery-and-Corruption-Ethical-Policy.pdf"
+      ],
+      "pdfs_fetched": 2,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "02342138"
+      ],
+      "conflicting_crns": [
+        "02342138"
+      ],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "03049649",
+      "company_name": "THE STATIONERY OFFICE LIMITED",
+      "norm_name": "THESTATIONERYOFFICELTD",
+      "postcode": "NR7 0HR",
+      "addr1": "18 CENTRAL AVENUE",
+      "post_town": "NORWICH",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "AUDIT EXEMPTION SUBSIDIARY",
+      "incorporation_date": "25/04/1995",
+      "sic1": "18140 - Binding and related services",
+      "mort_charges": 12,
+      "prev_name1": "",
+      "email_domain": "tso.co.uk",
+      "fts_name": "The Stationary Office"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.tso.co.uk:443/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.tso.co.uk:443/",
+        "https://www.tso.co.uk:443/GOV.UK-Terms-and-Conditions/",
+        "https://www.tso.co.uk:443/privacy-policy/",
+        "https://www.tso.co.uk:443/cookie-information/",
+        "https://www.tso.co.uk:443/modern-slavery-statement/",
+        "https://www.tso.co.uk:443/about-us",
+        "https://www.tso.co.uk:443/contact-us/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "05728557",
+      "company_name": "WATTS GROUP LIMITED",
+      "norm_name": "WATTSGROUPLTD",
+      "postcode": "EC3N 4TH",
+      "addr1": "1ST FLOOR",
+      "post_town": "LONDON",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "MEDIUM",
+      "incorporation_date": "02/03/2006",
+      "sic1": "71129 - Other engineering activities",
+      "mort_charges": 11,
+      "prev_name1": "",
+      "email_domain": "watts.co.uk",
+      "fts_name": "WATTS GROUP LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.watts.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.watts.co.uk/",
+        "https://www.watts.co.uk/privacy-terms-condition",
+        "https://www.watts.co.uk/case-studies/condition-surveys",
+        "https://www.watts.co.uk/case-studies/queensmere-observatory-shopping-centre",
+        "https://www.watts.co.uk/what-we-do/building-surveying/statutory-compliance",
+        "https://www.watts.co.uk/who-we-are",
+        "https://www.watts.co.uk/contact-us",
+        "https://www.watts.co.uk/media/fpgmbram/modern-slavery-policy.pdf",
+        "https://www.watts.co.uk/media/pc3eu43t/carbon-reduction-plan.pdf"
+      ],
+      "pdfs_fetched": 2,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "05728557"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "02887128",
+      "company_name": "FISHER & PAYKEL HEALTHCARE LIMITED",
+      "norm_name": "FISHERPAYKELHEALTHCARELTD",
+      "postcode": "SL6 7BU",
+      "addr1": "16 CORDWALLIS PARK",
+      "post_town": "MAIDENHEAD",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "13/01/1994",
+      "sic1": "86900 - Other human health activities",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "fphcare.co.uk",
+      "fts_name": "Fisher & Paykel Healthcare Limited"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.fphcare.com/us/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.fphcare.com/us/",
+        "https://www.fphcare.com/us/footer/privacy-statement/",
+        "https://www.fphcare.com/us/corporate/sustainability/governance/",
+        "https://www.fphcare.com/us/corporate/about-us/",
+        "https://www.fphcare.com/us/corporate/investor/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "00610201",
+      "company_name": "COSTAIN LIMITED",
+      "norm_name": "COSTAINLTD",
+      "postcode": "EC3A 8BE",
+      "addr1": "SEVENTH FLOOR",
+      "post_town": "LONDON",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "25/08/1958",
+      "sic1": "42110 - Construction of roads and motorways",
+      "mort_charges": 8,
+      "prev_name1": "",
+      "email_domain": "costain.com",
+      "fts_name": "COSTAIN LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": false,
+      "final_url": null,
+      "parked": false,
+      "pages_fetched": [],
+      "pdfs_fetched": 0,
+      "error": "HTTP 403"
+    },
+    "identity": null
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "13589704",
+      "company_name": "WORKFORCE MANAGEMENT SOFTWARE LIMITED",
+      "norm_name": "WORKFORCEMANAGEMENTSOFTWARELTD",
+      "postcode": "WC2N 6DF",
+      "addr1": "11 BUCKINGHAM STREET",
+      "post_town": "LONDON",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "27/08/2021",
+      "sic1": "62012 - Business and domestic software development",
+      "mort_charges": 0,
+      "prev_name1": "CAPITA WORKFORCE MANAGEMENT LIMITED",
+      "email_domain": "advt-group.com",
+      "fts_name": "WORKFORCE MANAGEMENT SOFTWARE LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://advt-group.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://advt-group.com/",
+        "https://advt-group.com/ai",
+        "https://advt-group.com/website-terms",
+        "https://advt-group.com/privacy-policy",
+        "https://advt-group.com/cookies-policy",
+        "https://advt-group.com/about-us",
+        "https://advt-group.com/contact-us"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "08774028",
+      "company_name": "CAYSH ENTERPRISE CIC",
+      "norm_name": "CAYSHENTERPRISECIC",
+      "postcode": "CR0 4WF",
+      "addr1": "WEATHERILL HOUSE NEW SOUTH QUARTER",
+      "post_town": "CROYDON",
+      "country": "ENGLAND",
+      "company_category": "Community Interest Company",
+      "accounts_category": "AUDIT EXEMPTION SUBSIDIARY",
+      "incorporation_date": "13/11/2013",
+      "sic1": "82990 - Other business support service activities n.e.c.",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "caysh.org",
+      "fts_name": "CAYSH"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.caysh.org/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.caysh.org/",
+        "https://www.caysh.org/about-4",
+        "https://www.caysh.org/about-us",
+        "https://www.caysh.org/copy-of-about-us"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER4_COLLISION",
+      "identity_verified": false,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": false,
+      "page_crns": [
+        "02802109"
+      ],
+      "conflicting_crns": [
+        "02802109"
+      ],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "tls13_v9_retried": true,
+    "rec": {
+      "company_number": "04796537",
+      "company_name": "EVOLVE HOUSING + SUPPORT",
+      "norm_name": "EVOLVEHOUSINGSUPPORT",
+      "postcode": "SW19 1JZ",
+      "addr1": "16 - 20 KINGSTON ROAD",
+      "post_town": "SOUTH WIMBLEDON",
+      "country": "ENGLAND",
+      "company_category": "PRI/LBG/NSC (Private, Limited by guarantee, no share capital, use of 'Limited' exemption)",
+      "accounts_category": "FULL",
+      "incorporation_date": "12/06/2003",
+      "sic1": "55900 - Other accommodation",
+      "mort_charges": 7,
+      "prev_name1": "SOUTH LONDON YMCA",
+      "email_domain": "evolvehousing.org.uk",
+      "fts_name": "Evolve Housing + Support"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.evolvehousing.org.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.evolvehousing.org.uk/",
+        "https://www.evolvehousing.org.uk/privacy-policy/",
+        "https://www.evolvehousing.org.uk/contact/",
+        "https://www.evolvehousing.org.uk/understand-our-work/about-us/",
+        "https://www.evolvehousing.org.uk/learn-and-share/10-facts-about-homelessness-london/",
+        "https://www.evolvehousing.org.uk/wp-content/uploads/2018/10/Evolve-Website-Privacy-Policy.pdf"
+      ],
+      "pdfs_fetched": 1,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "postcode_company_count": 2,
+      "shared_postcode_blocked": false,
+      "name_on_page": true,
+      "prev_name_on_page": false,
+      "page_crns": [
+        "04796537"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "574171535",
+          "scheme": "mod97",
+          "method": "vat_context",
+          "methods": [
+            "vat_context"
+          ],
+          "snippet": "51. Housing Association no. H4400. VAT no. 574171535. Site design by BothAssociates . B"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "07804221",
+      "company_name": "SCRUMCONNECT LIMITED",
+      "norm_name": "SCRUMCONNECTLTD",
+      "postcode": "TW18 4NL",
+      "addr1": "FRASER HOUSE 56, KINGSTON ROAD",
+      "post_town": "MIDDLESEX",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "MEDIUM",
+      "incorporation_date": "10/10/2011",
+      "sic1": "62020 - Information technology consultancy activities",
+      "mort_charges": 1,
+      "prev_name1": "",
+      "email_domain": "scrumconnect.com",
+      "fts_name": "SCRUMCONNECT LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.scrumconnect.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.scrumconnect.com/",
+        "https://www.scrumconnect.com/legal/terms-of-use",
+        "https://www.scrumconnect.com/legal/cookie-policy",
+        "https://www.scrumconnect.com/legal/privacy-policy",
+        "https://www.scrumconnect.com/legal/copyright-notice",
+        "https://www.scrumconnect.com/legal/carbon-reduction-plan",
+        "https://www.scrumconnect.com/legal/modern-slavery-act-statement"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "07804221"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "03438874",
+      "company_name": "VERSION 1 SOLUTIONS LIMITED",
+      "norm_name": "VERSION1SOLUTIONSLTD",
+      "postcode": "B2 5DB",
+      "addr1": "SUITE 3D&E, THIRD FLOOR",
+      "post_town": "BIRMINGHAM",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "24/09/1997",
+      "sic1": "62020 - Information technology consultancy activities",
+      "mort_charges": 7,
+      "prev_name1": "PATECH SOLUTIONS LIMITED",
+      "email_domain": "version1.com",
+      "fts_name": "VERSION 1 SOLUTIONS LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.version1.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.version1.com/",
+        "https://www.version1.com/industries/transport/",
+        "https://www.version1.com/terms-and-conditions/",
+        "https://www.version1.com/legal-and-governance-information/",
+        "https://www.version1.com/case-studies/tnmoc-version-1-generative-ai/",
+        "https://www.version1.com/services/strategy-design-and-change-consultancy/",
+        "https://www.version1.com/industries/pharmaceuticals-health-and-life-sciences/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "03438874",
+        "00257302"
+      ],
+      "conflicting_crns": [
+        "00257302"
+      ],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "00252567",
+      "company_name": "GE MEDICAL SYSTEMS LIMITED",
+      "norm_name": "GEMEDICALSYSTEMSLTD",
+      "postcode": "HP8 4SP",
+      "addr1": "POLLARDS WOOD",
+      "post_town": "CHALFONT ST. GILES",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "08/12/1930",
+      "sic1": "46900 - Non-specialised wholesale trade",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "gehealthcare.com",
+      "fts_name": "GE Medical Systems Ltd"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.gehealthcare.com/en-us",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.gehealthcare.com/en-us",
+        "https://www.gehealthcare.com/en-us/about/latest-innovations",
+        "https://www.gehealthcare.com/en-us/about/terms-and-conditions",
+        "https://www.gehealthcare.com/en-us/about/compliance",
+        "https://www.gehealthcare.com/en-us/about/expanded-access-policy",
+        "https://www.gehealthcare.com/en-us/about/privacy/privacy-policy",
+        "https://www.gehealthcare.com/en-us/about",
+        "https://www.gehealthcare.com/content/dam/gehc/sitecore-migrated-assets/gehc/us/files/privacy-policy/gehccaliforniaonlineprivacypolicyfinal.pdf",
+        "https://www.gehealthcare.com/content/dam/gehc/global/footer/documents/final-2026-msa-canada-with-attestations.pdf"
+      ],
+      "pdfs_fetched": 2,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER4_COLLISION",
+      "identity_verified": false,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "tls13_v9_retried": true,
+    "rec": {
+      "company_number": "05754722",
+      "company_name": "A-TO-E TRAINING AND SOLUTIONS LTD",
+      "norm_name": "ATOETRAININGANDSOLUTIONSLTD",
+      "postcode": "N19 3QP",
+      "addr1": "UNIT 2 LYSANDER MEWS",
+      "post_town": "LONDON",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "24/03/2006",
+      "sic1": "85600 - Educational support services",
+      "mort_charges": 4,
+      "prev_name1": "",
+      "email_domain": "a-ets.co.uk",
+      "fts_name": "A to E Training & Solutions.co.uk"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.a-ets.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.a-ets.com/",
+        "https://www.a-ets.com/terms-and-conditions/",
+        "https://www.a-ets.com/privacy-policy/",
+        "https://www.a-ets.com/cookies-policy/",
+        "https://www.a-ets.com/product-returns-policy/",
+        "https://www.a-ets.com/faqs/",
+        "https://www.a-ets.com/about-us/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "postcode_company_count": 6,
+      "shared_postcode_blocked": false,
+      "name_on_page": true,
+      "prev_name_on_page": false,
+      "page_crns": [
+        "05754722"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "882235907",
+          "scheme": "mod97",
+          "method": "vat_context",
+          "methods": [
+            "vat_context"
+          ],
+          "snippet": "s Policy Registered No: 05754722 | VAT No: 882 2359 07 | Qualsafe Registered Centre No: 0"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "02569386",
+      "company_name": "AMETEK (GB) LIMITED",
+      "norm_name": "AMETEKGBLTD",
+      "postcode": "LE4 9JD",
+      "addr1": "2 NEW STAR ROAD",
+      "post_town": "LEICESTER",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "18/12/1990",
+      "sic1": "26511 - Manufacture of electronic measuring, testing etc. equipment, not for industrial process control",
+      "mort_charges": 2,
+      "prev_name1": "LLOYD INSTRUMENTS LIMITED",
+      "email_domain": "ametek.com",
+      "fts_name": "AMETEK (GB) LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": false,
+      "final_url": null,
+      "parked": false,
+      "pages_fetched": [],
+      "pdfs_fetched": 0,
+      "error": "HTTP 429"
+    },
+    "identity": null
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "CE005376",
+      "company_name": "ACTION TOGETHER CIO",
+      "norm_name": "ACTIONTOGETHERCIO",
+      "postcode": "",
+      "addr1": "",
+      "post_town": "",
+      "country": "",
+      "company_category": "Charitable Incorporated Organisation",
+      "accounts_category": "NO ACCOUNTS FILED",
+      "incorporation_date": "10/02/2016",
+      "sic1": "None Supplied",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "actiontogether.org.uk",
+      "fts_name": "ACTION TOGETHER CIO"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.actiontogether.org.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.actiontogether.org.uk/",
+        "https://www.actiontogether.org.uk/cookies",
+        "https://www.actiontogether.org.uk/action-together-cio-privacy-notice",
+        "https://www.actiontogether.org.uk/about-us",
+        "https://www.actiontogether.org.uk/we-are-vcqa-2026",
+        "https://www.actiontogether.org.uk/action-together-celebrates-10-years",
+        "https://www.actiontogether.org.uk/live-well-spaces-hope-and-connection"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER4_COLLISION",
+      "identity_verified": false,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "04168225",
+      "company_name": "CERTAS ENERGY UK LIMITED",
+      "norm_name": "CERTASENERGYUKLTD",
+      "postcode": "WA3 6GR",
+      "addr1": "1ST FLOOR ALLDAY HOUSE",
+      "post_town": "BIRCHWOOD",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "26/02/2001",
+      "sic1": "46719 - Wholesale of other fuels and related products",
+      "mort_charges": 1,
+      "prev_name1": "GB OILS LIMITED",
+      "email_domain": "certasenergy.co.uk",
+      "fts_name": "CERTAS ENERGY UK LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://certasenergy.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://certasenergy.co.uk/",
+        "https://certasenergy.co.uk/news/certas-energy-news/top-5-tips-for-keeping-your-farm-moving/",
+        "https://certasenergy.co.uk/policies/",
+        "https://certasenergy.co.uk/policies/privacy-policy/",
+        "https://certasenergy.co.uk/policies/modern-slavery-statement-2026/",
+        "https://certasenergy.co.uk/faqs/",
+        "https://certasenergy.co.uk/about-us/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "04168225"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "844283419",
+          "scheme": "mod97",
+          "method": "vat_context",
+          "methods": [
+            "vat_context"
+          ],
+          "snippet": "any Registration Number: 4168225 | VAT Number: 844 2834 19 As a supplier of partially or full"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "12261569",
+      "company_name": "EQUINOX PROFESSIONAL CONSULTANCY LIMITED",
+      "norm_name": "EQUINOXPROFESSIONALCONSULTANCYLTD",
+      "postcode": "CV7 7PT",
+      "addr1": "MERIDEN HALL MAIN ROAD",
+      "post_town": "COVENTRY",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "SMALL",
+      "incorporation_date": "14/10/2019",
+      "sic1": "78109 - Other activities of employment placement agencies",
+      "mort_charges": 5,
+      "prev_name1": "",
+      "email_domain": "equinoxconsultancy.co.uk",
+      "fts_name": "Equinox Professional Consultancy Ltd"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.equinoxconsultancy.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.equinoxconsultancy.co.uk/",
+        "https://www.equinoxconsultancy.co.uk/terms-conditions/",
+        "https://www.equinoxconsultancy.co.uk/cookie-policy/",
+        "https://www.equinoxconsultancy.co.uk/privacy-policy/",
+        "https://www.equinoxconsultancy.co.uk/about-us/",
+        "https://www.equinoxconsultancy.co.uk/clients/faqs/",
+        "https://www.equinoxconsultancy.co.uk/candidates/faqs/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "04881571"
+      ],
+      "conflicting_crns": [
+        "04881571"
+      ],
+      "vat_candidates": [
+        {
+          "vat": "844278800",
+          "scheme": "mod97",
+          "method": "vat_context",
+          "methods": [
+            "vat_context"
+          ],
+          "snippet": "land with Company Number 04881571,.VAT Number 844 2788 00. Last updated: 16.04.15 Terms & Co"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "02563160",
+      "company_name": "ALT BERG LIMITED",
+      "norm_name": "ALTBERGLTD",
+      "postcode": "DL10 4TG",
+      "addr1": "UNIT 2B RACECOURSE ROAD",
+      "post_town": "RICHMOND",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "28/11/1990",
+      "sic1": "15200 - Manufacture of footwear",
+      "mort_charges": 3,
+      "prev_name1": "",
+      "email_domain": "altberg.co.uk",
+      "fts_name": "ALT BERG LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://altberg.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://altberg.co.uk/",
+        "https://altberg.co.uk/terms-conditions",
+        "https://altberg.co.uk/privacy-policy",
+        "https://altberg.co.uk/contact-us",
+        "https://altberg.co.uk/delivery-returns",
+        "https://altberg.co.uk/contact-us/book-an-appointment",
+        "https://altberg.co.uk/the-altberg-factory/the-beginning-of-altberg",
+        "https://altberg.co.uk/Portals/0/Documents/GDPRPolicyStatement.pdf",
+        "https://altberg.co.uk/Portals/0/Documents/PPN-0621-Carbon-Reduction-Plan_Altberg_%20240325.pdf"
+      ],
+      "pdfs_fetched": 2,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "02174990",
+      "company_name": "SOFTCAT PLC",
+      "norm_name": "SOFTCATPLC",
+      "postcode": "SL7 1LW",
+      "addr1": "SOLAR HOUSE",
+      "post_town": "MARLOW",
+      "country": "UNITED KINGDOM",
+      "company_category": "Public Limited Company",
+      "accounts_category": "GROUP",
+      "incorporation_date": "07/10/1987",
+      "sic1": "62090 - Other information technology service activities",
+      "mort_charges": 3,
+      "prev_name1": "",
+      "email_domain": "softcat.com",
+      "fts_name": "SOFTCAT PLC"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://softcat.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://softcat.com/",
+        "https://softcat.com/partners/samsung",
+        "https://www.softcat.com/general-terms-and-policies",
+        "https://softcat.com/solutions/data-centre-and-private-cloud",
+        "https://www.softcat.com/general-terms-and-policies/website-terms-of-use",
+        "https://www.softcat.com/privacy-policy-overview/privacy-policy",
+        "https://www.softcat.com/corporate-responsibility/modern-slavery-statement"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "02174990"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "491848503",
+          "scheme": "mod97",
+          "method": "explicit_gb",
+          "methods": [
+            "explicit_gb",
+            "vat_context"
+          ],
+          "snippet": "No 02174990. VAT Registration: No. GB 491 8485 03. Samsung | Partners | Softcat Skip"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "SC114142",
+      "company_name": "BELL GROUP LTD",
+      "norm_name": "BELLGROUPLTD",
+      "postcode": "ML6 9BG",
+      "addr1": "BELL BUSINESS PARK",
+      "post_town": "AIRDRIE",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "21/10/1988",
+      "sic1": "43341 - Painting",
+      "mort_charges": 15,
+      "prev_name1": "BELL DECORATING GROUP LIMITED",
+      "email_domain": "bellgroup.co.uk",
+      "fts_name": "Bell Group Limited"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.bellgroup.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.bellgroup.co.uk/",
+        "https://www.bellgroup.co.uk/terms-of-use-bell-group/",
+        "https://www.bellgroup.co.uk/case-studies/net-zero-retrofit-for-1950s-70s-homes-bell/",
+        "https://www.bellgroup.co.uk/our-company/environmental-sustainability/",
+        "https://www.bellgroup.co.uk/contact/",
+        "https://www.bellgroup.co.uk/our-company/about-us/",
+        "https://www.bellgroup.co.uk/our-company/our-group/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER3_NAME_TOWN",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "10427303",
+      "company_name": "HARMONY FIRE LIMITED",
+      "norm_name": "HARMONYFIRELTD",
+      "postcode": "BA20 2SU",
+      "addr1": "CLARENCE HOUSE WATERCOMBE LANE",
+      "post_town": "YEOVIL",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "13/10/2016",
+      "sic1": "71122 - Engineering related scientific and technical consulting activities",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "harmonyfire.com",
+      "fts_name": "Harmony Fire Ltd"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://harmonyfire.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://harmonyfire.com/",
+        "https://harmonyfire.com/privacy-policy/",
+        "https://harmonyfire.com/cookies-policy/",
+        "https://harmonyfire.com/modern-slavery-policy/",
+        "https://harmonyfire.com/environmental-social-governance/",
+        "https://harmonyfire.com/about-us/",
+        "https://harmonyfire.com/contact-us/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "10427303"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "03441080",
+      "company_name": "CORGI HOSIERY LIMITED",
+      "norm_name": "CORGIHOSIERYLTD",
+      "postcode": "SA18 3DS",
+      "addr1": "NEW ROAD",
+      "post_town": "AMMANFORD",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "SMALL",
+      "incorporation_date": "29/09/1997",
+      "sic1": "14310 - Manufacture of knitted and crocheted hosiery",
+      "mort_charges": 7,
+      "prev_name1": "CORGI SOCKS AND KNITWEAR LIMITED",
+      "email_domain": "corgi-socks.com",
+      "fts_name": "CORGI HOSIERY LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "http://corgi-socks.com/",
+      "parked": false,
+      "pages_fetched": [
+        "http://corgi-socks.com/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER4_COLLISION",
+      "identity_verified": false,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": false,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "02880501",
+      "company_name": "SOCOTEC UK LIMITED",
+      "norm_name": "SOCOTECUKLTD",
+      "postcode": "DE15 0YZ",
+      "addr1": "SOCOTEC HOUSE BRETBY BUSINESS PARK",
+      "post_town": "BRETBY",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "14/12/1993",
+      "sic1": "71200 - Technical testing and analysis",
+      "mort_charges": 8,
+      "prev_name1": "ENVIRONMENTAL SCIENTIFICS GROUP LIMITED",
+      "email_domain": "socotec.com",
+      "fts_name": "SOCOTEC UK Limited"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": false,
+      "final_url": null,
+      "parked": false,
+      "pages_fetched": [],
+      "pdfs_fetched": 0,
+      "error": "HTTP 403"
+    },
+    "identity": null
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "09490223",
+      "company_name": "GREATER TOGETHER MANCHESTER",
+      "norm_name": "GREATERTOGETHERMANCHESTER",
+      "postcode": "BL9 0ND",
+      "addr1": "ST JOHN'S HOUSE",
+      "post_town": "BURY",
+      "country": "ENGLAND",
+      "company_category": "PRI/LBG/NSC (Private, Limited by guarantee, no share capital, use of 'Limited' exemption)",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "14/03/2015",
+      "sic1": "88990 - Other social work activities without accommodation n.e.c.",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "greatertogethermanchester.org",
+      "fts_name": "GREATER TOGETHER MANCHESTER"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.greatertogethermanchester.org/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.greatertogethermanchester.org/",
+        "https://www.greatertogethermanchester.org/terms-conditions",
+        "https://www.greatertogethermanchester.org/privacy-policy",
+        "https://www.greatertogethermanchester.org/about-us",
+        "https://www.greatertogethermanchester.org/contact-us"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "09490223"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "11815511",
+      "company_name": "SPECTRUM WELLNESS UK LTD",
+      "norm_name": "SPECTRUMWELLNESSUKLTD",
+      "postcode": "M1 1DB",
+      "addr1": "9 STEVENSON SQUARE",
+      "post_town": "MANCHESTER",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "08/02/2019",
+      "sic1": "62012 - Business and domestic software development",
+      "mort_charges": 1,
+      "prev_name1": "",
+      "email_domain": "spectrum.life",
+      "fts_name": "SPECTRUM WELLNESS UK LTD"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.spectrum.life/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.spectrum.life/",
+        "https://www.spectrum.life/terms-and-conditions-ie/",
+        "https://www.spectrum.life/terms-and-conditions-uk/",
+        "https://www.spectrum.life/privacy/",
+        "https://www.spectrum.life/cookies/",
+        "https://www.spectrum.life/dei-policy/",
+        "https://www.spectrum.life/modern-slavery-and-human-trafficking/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "00555787",
+        "11815511"
+      ],
+      "conflicting_crns": [
+        "00555787"
+      ],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "11115771",
+      "company_name": "EASEFIX LTD",
+      "norm_name": "EASEFIXLTD",
+      "postcode": "W1W 5PF",
+      "addr1": "167-169 GREAT PORTLAND STREET",
+      "post_town": "LONDON",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "18/12/2017",
+      "sic1": "62090 - Other information technology service activities",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "easefix.com",
+      "fts_name": "EASEFIX LTD"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.easefix.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.easefix.com/",
+        "https://www.easefix.com/contact",
+        "https://www.easefix.com/contact-us",
+        "https://www.easefix.com/terms",
+        "https://www.easefix.com/terms-and-conditions",
+        "https://www.easefix.com/terms-of-use",
+        "https://www.easefix.com/privacy-policy"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER4_COLLISION",
+      "identity_verified": false,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "07058753",
+      "company_name": "A&R SERVICES (ESW) LIMITED",
+      "norm_name": "ARSERVICESESWLTD",
+      "postcode": "BS3 2UN",
+      "addr1": "27 BROOKGATE",
+      "post_town": "BRISTOL",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "28/10/2009",
+      "sic1": "43210 - Electrical installation",
+      "mort_charges": 2,
+      "prev_name1": "A&R SERVICES (ELECTRICAL S.W.) LIMITED",
+      "email_domain": "ar-services.co.uk",
+      "fts_name": "A & R Services (ESW) Ltd"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://ar-services.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://ar-services.co.uk/",
+        "https://ar-services.co.uk/privacy-policy/",
+        "https://ar-services.co.uk/550-2/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "09748445",
+      "company_name": "SHIELD MECHANICAL ELECTRICAL & FACILITIES SERVICES LTD",
+      "norm_name": "SHIELDMECHANICALELECTRICALFACILITIESSERVICESLTD",
+      "postcode": "BS15 3QY",
+      "addr1": "SHIELD HOME 135 HIGH STREET",
+      "post_town": "BRISTOL",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "25/08/2015",
+      "sic1": "43210 - Electrical installation",
+      "mort_charges": 0,
+      "prev_name1": "SHIELD MECHANICAL & ELECTRICAL SERVICES LIMITED",
+      "email_domain": "shieldservicesgroup.com",
+      "fts_name": "SHIELD MECHANICAL ELECTRICAL and FACILITIES SERVICES LTD"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://shieldservicesgroup.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://shieldservicesgroup.com/",
+        "https://shieldservicesgroup.com/terms-of-use/",
+        "https://shieldservicesgroup.com/category/asbestos-news/",
+        "https://shieldservicesgroup.com/services/asbestos-removal/",
+        "https://shieldservicesgroup.com/asbestos-removal-and-management-in-2027-what-uk-businesses-need-to-know/",
+        "https://shieldservicesgroup.com/policies/",
+        "https://shieldservicesgroup.com/privacy-policy/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "01889657"
+      ],
+      "conflicting_crns": [
+        "01889657"
+      ],
+      "vat_candidates": [
+        {
+          "vat": "880223831",
+          "scheme": "mod97",
+          "method": "vat_context",
+          "methods": [
+            "vat_context"
+          ],
+          "snippet": "mpany Registered Number 01889657 \u2022 VAT Number 880 2238 31 \u2022 Asbestos License Number 84220068"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "03546919",
+      "company_name": "MLG UK LIMITED",
+      "norm_name": "MLGUKLTD",
+      "postcode": "BS37 5NG",
+      "addr1": "UNIT 3 ARMSTRONG COURT ARMSTRONG WAY",
+      "post_town": "BRISTOL",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "16/04/1998",
+      "sic1": "43999 - Other specialised construction activities n.e.c.",
+      "mort_charges": 1,
+      "prev_name1": "",
+      "email_domain": "mlguk.net",
+      "fts_name": "MLG UK LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.mlggroup.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.mlggroup.co.uk/",
+        "https://www.mlggroup.co.uk/terms-conditions/",
+        "https://www.mlggroup.co.uk/sectors/sectors-heritage-conservation/",
+        "https://www.mlggroup.co.uk/cookies/",
+        "https://www.mlggroup.co.uk/privacy-policy/",
+        "https://www.mlggroup.co.uk/contact/",
+        "https://www.mlggroup.co.uk/about-us/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "03546919"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "01633646",
+      "company_name": "L.A. INTERNATIONAL COMPUTER CONSULTANTS LIMITED",
+      "norm_name": "LAINTERNATIONALCOMPUTERCONSULTANTSLTD",
+      "postcode": "ST1 5UB",
+      "addr1": "INTERNATIONAL HOUSE",
+      "post_town": "STOKE-ON-TRENT",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "06/05/1982",
+      "sic1": "78200 - Temporary employment agency activities",
+      "mort_charges": 4,
+      "prev_name1": "",
+      "email_domain": "lainternational.com",
+      "fts_name": "L.A. INTERNATIONAL COMPUTER CONSULTANTS LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.lainternational.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.lainternational.com/",
+        "https://www.lainternational.com/cm/termsofuse",
+        "https://www.lainternational.com/cm/sectors/health",
+        "https://www.lainternational.com/cm/sectors/education",
+        "https://www.lainternational.com/cm/sectors/transportation",
+        "https://www.lainternational.com/cm/sectors/nuclear-energy-utilities",
+        "https://www.lainternational.com/blog/client-case-study-private-healthcare-facility"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "01633646"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "844273325",
+          "scheme": "mod97",
+          "method": "vat_context",
+          "methods": [
+            "vat_context"
+          ],
+          "snippet": "d & Wales Company No. 01633646. GB VAT number 844273325. Recruitment website by www.recrui"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "00943935",
+      "company_name": "CAPGEMINI UK PLC",
+      "norm_name": "CAPGEMINIUKPLC",
+      "postcode": "EC4V 4HN",
+      "addr1": "95 QUEEN VICTORIA STREET",
+      "post_town": "LONDON",
+      "country": "UNITED KINGDOM",
+      "company_category": "Public Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "10/12/1968",
+      "sic1": "62020 - Information technology consultancy activities",
+      "mort_charges": 2,
+      "prev_name1": "",
+      "email_domain": "capgemini.com",
+      "fts_name": "CAPGEMINI UK PLC"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.capgemini.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.capgemini.com/",
+        "https://www.capgemini.com/terms-of-use/",
+        "https://www.capgemini.com/about-us/who-we-are/innovation-ecosystem/",
+        "https://www.capgemini.com/insights/research-library/technovision-2026-guide-for-ctos-and-cios/",
+        "https://www.capgemini.com/news/inside-stories/enabling-real-time-dna-analysis-for-wildlife-conservation/",
+        "https://www.capgemini.com/cookie-policy/",
+        "https://www.capgemini.com/privacy-notice/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER3_NAME_TOWN",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "SC357435",
+      "company_name": "GLOBALLOGIC CORP. UK LTD.",
+      "norm_name": "GLOBALLOGICCORPUKLTD",
+      "postcode": "G1 2EU",
+      "addr1": "24 ST VINCENT PLACE",
+      "post_town": "GLASGOW",
+      "country": "SCOTLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "30/03/2009",
+      "sic1": "62020 - Information technology consultancy activities",
+      "mort_charges": 3,
+      "prev_name1": "ECS EUROPE LIMITED",
+      "email_domain": "globallogic.com",
+      "fts_name": "GLOBALLOGIC CORP. UK LTD."
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": false,
+      "final_url": null,
+      "parked": false,
+      "pages_fetched": [],
+      "pdfs_fetched": 0,
+      "error": "HTTP 403"
+    },
+    "identity": null
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "01879370",
+      "company_name": "LRQA LIMITED",
+      "norm_name": "LRQALTD",
+      "postcode": "B37 7ES",
+      "addr1": "1, TRINITY PARK",
+      "post_town": "BIRMINGHAM",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "AUDIT EXEMPTION SUBSIDIARY",
+      "incorporation_date": "21/01/1985",
+      "sic1": "82990 - Other business support service activities n.e.c.",
+      "mort_charges": 1,
+      "prev_name1": "LLOYD'S REGISTER QUALITY ASSURANCE LIMITED",
+      "email_domain": "lrqa.com",
+      "fts_name": "LRQA LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": false,
+      "final_url": null,
+      "parked": false,
+      "pages_fetched": [],
+      "pdfs_fetched": 0,
+      "error": "HTTP 403"
+    },
+    "identity": null
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "05055685",
+      "company_name": "CSA (SERVICES) LTD",
+      "norm_name": "CSASERVICESLTD",
+      "postcode": "NE13 9BA",
+      "addr1": "2 ESH PLAZA",
+      "post_town": "NEWCASTLE UPON TYNE",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "SMALL",
+      "incorporation_date": "25/02/2004",
+      "sic1": "94110 - Activities of business and employers membership organizations",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "csa-uk.com",
+      "fts_name": "CSA (SERVICES) LTD"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.csa-uk.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.csa-uk.com/",
+        "https://www.csa-uk.com/terms-and-conditions",
+        "https://www.csa-uk.com/privacy-statement",
+        "https://www.csa-uk.com/csa-cookie-policy",
+        "https://www.csa-uk.com/_hcms/mem/login?redirect_url=https%3A%2F%2Fwww.csa-uk.com%2Fcsa-compliance-roundup",
+        "https://www.csa-uk.com/_hcms/mem/login?redirect_url=https%3A%2F%2Fwww.csa-uk.com%2Fcompliance-and-guidance",
+        "https://www.csa-uk.com/_hcms/mem/login?redirect_url=https%3A%2F%2Fwww.csa-uk.com%2Fpolicy-work-and-insights"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "OC418271",
+      "company_name": "ASPIRE CP LLP",
+      "norm_name": "ASPIRECPLLP",
+      "postcode": "WC1A 2SN",
+      "addr1": "2ND FLOOR, RUNWAY EAST",
+      "post_town": "LONDON",
+      "country": "ENGLAND",
+      "company_category": "Limited Liability Partnership",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "20/07/2017",
+      "sic1": "None Supplied",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "aspirecp.com",
+      "fts_name": "ASPIRE CP LLP"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://aspiredm.com/aspiredm/aspirecp-compulsory-purchase-advisers/",
+      "parked": false,
+      "pages_fetched": [
+        "https://aspiredm.com/aspiredm/aspirecp-compulsory-purchase-advisers/",
+        "https://aspiredm.com/terms-conditions/",
+        "https://aspiredm.com/privacy-policy-2/",
+        "https://aspiredm.com/cookie-policy-uk/",
+        "https://aspiredm.com/contact-us/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "00414220",
+      "company_name": "PA CONSULTING SERVICES LIMITED",
+      "norm_name": "PACONSULTINGSERVICESLTD",
+      "postcode": "SW1E 5DN",
+      "addr1": "10 BRESSENDEN PLACE",
+      "post_town": "LONDON",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "03/07/1946",
+      "sic1": "70229 - Management consultancy activities other than financial management",
+      "mort_charges": 16,
+      "prev_name1": "",
+      "email_domain": "paconsulting.com",
+      "fts_name": "PA Consulting Services Ltd"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.paconsulting.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.paconsulting.com/",
+        "https://www.paconsulting.com/about/legal",
+        "https://www.paconsulting.com/about/legal/privacy-policy",
+        "https://www.paconsulting.com/about/legal/s172-statements",
+        "https://www.paconsulting.com/about/our-strategic-partnership-with-jacobs",
+        "https://www.paconsulting.com/about/global-innovation-and-technology-centre",
+        "https://www.paconsulting.com/insights/attracting-private-capital-to-defence-a-powerful-growth-opportunity-for-the-uk"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "tls13_v9_retried": true,
+    "rec": {
+      "company_number": "03513906",
+      "company_name": "THE HUMAN SUPPORT GROUP LIMITED",
+      "norm_name": "THEHUMANSUPPORTGROUPLTD",
+      "postcode": "NG7 2SZ",
+      "addr1": "CARDINAL HOUSE ABBEYFIELD COURT",
+      "post_town": "NOTTINGHAM",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "19/02/1998",
+      "sic1": "86900 - Other human health activities",
+      "mort_charges": 5,
+      "prev_name1": "",
+      "email_domain": "candchealthcare.co.uk",
+      "fts_name": "THE HUMAN SUPPORT GROUP LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://candchealthcare.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://candchealthcare.co.uk/",
+        "https://candchealthcare.co.uk/terms-of-use/",
+        "https://candchealthcare.co.uk/privacy-policy/",
+        "https://candchealthcare.co.uk/cookies-policy/",
+        "https://candchealthcare.co.uk/modern-slavery/",
+        "https://candchealthcare.co.uk/about-us/",
+        "https://candchealthcare.co.uk/contact-us/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "postcode_company_count": 48,
+      "shared_postcode_blocked": false,
+      "name_on_page": true,
+      "prev_name_on_page": false,
+      "page_crns": [
+        "06991398"
+      ],
+      "conflicting_crns": [
+        "06991398"
+      ],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "10120396",
+      "company_name": "VERSION 2 LIGHTS LIMITED",
+      "norm_name": "VERSION2LIGHTSLTD",
+      "postcode": "RG8 8QT",
+      "addr1": "THE OLD GRAIN STORE",
+      "post_town": "READING",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "12/04/2016",
+      "sic1": "77291 - Renting and leasing of media entertainment equipment",
+      "mort_charges": 3,
+      "prev_name1": "",
+      "email_domain": "v2lights.co.uk",
+      "fts_name": "Version 2 Lights Limited"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://v2lights.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://v2lights.co.uk/",
+        "https://v2lights.co.uk/legal",
+        "https://v2lights.co.uk/contact-us"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "10120396"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "241085532",
+          "scheme": "mod9755",
+          "method": "explicit_gb",
+          "methods": [
+            "explicit_gb",
+            "vat_context"
+          ],
+          "snippet": "d and Wales No. 10120396 | VAT No. GB 241 0855 32 | Company Ownership: Mr Nicholas A"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "IP19059R",
+      "company_name": "SANCTUARY HOUSING ASSOCIATION",
+      "norm_name": "SANCTUARYHOUSINGASSOCIATION",
+      "postcode": "",
+      "addr1": "",
+      "post_town": "",
+      "country": "",
+      "company_category": "Registered Society",
+      "accounts_category": "NO ACCOUNTS FILED",
+      "incorporation_date": "01/01/1981",
+      "sic1": "None Supplied",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "sanctuary.co.uk",
+      "fts_name": "SANCTUARY HOUSING ASSOCIATION"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.sanctuary.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.sanctuary.co.uk/",
+        "https://www.sanctuary.co.uk/terms-use",
+        "https://www.sanctuary.co.uk/advice-and-guidance/tenancy-fraud/webform-illegal-sublet",
+        "https://www.sanctuary.co.uk/advice-and-guidance/home-safety-compliance/asbestos-safety",
+        "https://www.sanctuary.co.uk/cookie-policy",
+        "https://www.sanctuary.co.uk/privacy-statement",
+        "https://www.sanctuary.co.uk/sustainability/governance",
+        "https://www.sanctuary.co.uk/sites/default/files/2026-06/sanctuary-slavery-and-human-trafficking-statement-2026.pdf"
+      ],
+      "pdfs_fetched": 1,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER4_COLLISION",
+      "identity_verified": false,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "06329855",
+      "company_name": "PREMIER BUSINESS AUDIO LIMITED",
+      "norm_name": "PREMIERBUSINESSAUDIOLTD",
+      "postcode": "RG28 7PF",
+      "addr1": "LAVERSTOKE GRANGE",
+      "post_town": "WHITCHURCH",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "01/08/2007",
+      "sic1": "59200 - Sound recording and music publishing activities",
+      "mort_charges": 4,
+      "prev_name1": "PREMIER BUSINESS AUDIO 2007 LIMITED",
+      "email_domain": "premiercx.co.uk",
+      "fts_name": "Premier Business Audio Limited"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.premiercx.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.premiercx.co.uk/",
+        "https://www.premiercx.co.uk/website-terms-of-use",
+        "https://www.premiercx.co.uk/cookie-policy",
+        "https://www.premiercx.co.uk/privacy-policy",
+        "https://www.premiercx.co.uk/anti-slavery-policy",
+        "https://www.premiercx.co.uk/acceptable-use-policy",
+        "https://www.premiercx.co.uk/about-us"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "06329855"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "03390805",
+      "company_name": "GLOBAL RESOURCING LTD",
+      "norm_name": "GLOBALRESOURCINGLTD",
+      "postcode": "GU15 3YL",
+      "addr1": "THE ARENA BUILDING B WATCHMOOR PARK",
+      "post_town": "CAMBERLEY",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "23/06/1997",
+      "sic1": "78200 - Temporary employment agency activities",
+      "mort_charges": 9,
+      "prev_name1": "",
+      "email_domain": "global-resourcing.com",
+      "fts_name": "Global Resourcing Ltd"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.global-resourcing.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.global-resourcing.com/",
+        "https://www.global-resourcing.com/content/partnering-once-again-with-the-department-for-science-innovation-and-technology/",
+        "https://www.global-resourcing.com/policies/",
+        "https://www.global-resourcing.com/privacy-policy/",
+        "https://www.global-resourcing.com/about-us/",
+        "https://www.global-resourcing.com/contact-us/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "03390805"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "739705601",
+          "scheme": "mod97",
+          "method": "vat_context",
+          "methods": [
+            "vat_context"
+          ],
+          "snippet": "pany registration number: 3390805. VAT Number: 739 7056 01. Registered in England & Wales \u00a9 C"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "02859620",
+      "company_name": "NORTH EAST AUTISM SOCIETY",
+      "norm_name": "NORTHEASTAUTISMSOCIETY",
+      "postcode": "DH2 1AN",
+      "addr1": "15 LUMLEY COURT",
+      "post_town": "CHESTER LE STREET",
+      "country": "",
+      "company_category": "PRI/LBG/NSC (Private, Limited by guarantee, no share capital, use of 'Limited' exemption)",
+      "accounts_category": "FULL",
+      "incorporation_date": "06/10/1993",
+      "sic1": "85200 - Primary education",
+      "mort_charges": 20,
+      "prev_name1": "TYNE AND WEAR AUTISTIC SOCIETY",
+      "email_domain": "ne-as.org.uk",
+      "fts_name": "North East Autism Society"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.ne-as.org.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.ne-as.org.uk/",
+        "https://www.ne-as.org.uk/terms-and-conditions/",
+        "https://www.ne-as.org.uk/independent-review-into-mental-health-conditions-adhd-and-autism-our-response/",
+        "https://www.ne-as.org.uk/cookie-policy/",
+        "https://www.ne-as.org.uk/privacy-policy/",
+        "https://www.ne-as.org.uk/about-us/",
+        "https://www.ne-as.org.uk/contact-us/",
+        "https://www.ne-as.org.uk/wp-content/uploads/2026/09/Anti-Slavery-and-Human-Trafficking-Policy-26-27-Version-1.pdf",
+        "https://www.ne-as.org.uk/wp-content/uploads/2026/03/Gender-Pay-Gap-Report-2025-for-submission.pdf"
+      ],
+      "pdfs_fetched": 2,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "01999032",
+      "company_name": "JOHN MARTIN-HOYES LIMITED",
+      "norm_name": "JOHNMARTINHOYESLTD",
+      "postcode": "LN6 3JZ",
+      "addr1": "MARTIN HOUSE",
+      "post_town": "LINCOLN",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "SMALL",
+      "incorporation_date": "12/03/1986",
+      "sic1": "41100 - Development of building projects",
+      "mort_charges": 14,
+      "prev_name1": "",
+      "email_domain": "johnmartin-hoyes.co.uk",
+      "fts_name": "JOHN MARTIN-HOYES LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.johnmartin-hoyes.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.johnmartin-hoyes.co.uk/",
+        "https://www.johnmartin-hoyes.co.uk/website-terms-of-use/",
+        "https://www.johnmartin-hoyes.co.uk/cookies/",
+        "https://www.johnmartin-hoyes.co.uk/privacy-policy/",
+        "https://www.johnmartin-hoyes.co.uk/contact-us/",
+        "https://www.johnmartin-hoyes.co.uk/our-company/",
+        "https://www.johnmartin-hoyes.co.uk/contact-thank-you/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": false,
+      "page_crns": [
+        "01999032",
+        "04590955"
+      ],
+      "conflicting_crns": [
+        "04590955"
+      ],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "02915112",
+      "company_name": "VIMPEX LIMITED",
+      "norm_name": "VIMPEXLTD",
+      "postcode": "SS3 0PJ",
+      "addr1": "38 STAR LANE",
+      "post_town": "GREAT WAKERING",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "31/03/1994",
+      "sic1": "26110 - Manufacture of electronic components",
+      "mort_charges": 3,
+      "prev_name1": "",
+      "email_domain": "vimpex.co.uk",
+      "fts_name": "Vimpex Limited"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.vimpex.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.vimpex.co.uk/",
+        "https://www.vimpex.co.uk/legal/rohs-policy",
+        "https://www.vimpex.co.uk/legal/reach-policy",
+        "https://www.vimpex.co.uk/legal/quality-policy",
+        "https://www.vimpex.co.uk/legal/weee-compliance",
+        "https://www.vimpex.co.uk/legal/labour-standards",
+        "https://www.vimpex.co.uk/legal/conditions-of-sale"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "02915112"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "04552007",
+      "company_name": "PHOENIX HEALTHCARE PRODUCTS LIMITED",
+      "norm_name": "PHOENIXHEALTHCAREPRODUCTSLTD",
+      "postcode": "NG4 2JN",
+      "addr1": "UNIT 1 MORRIS COURT",
+      "post_town": "NOTTINGHAM",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "02/10/2002",
+      "sic1": "96090 - Other service activities n.e.c.",
+      "mort_charges": 3,
+      "prev_name1": "",
+      "email_domain": "physiosupplies.co.uk",
+      "fts_name": "Phoenix Healthcare Products Ltd"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://physiosupplies.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://physiosupplies.co.uk/",
+        "https://physiosupplies.co.uk/pages/terms-conditions",
+        "https://physiosupplies.co.uk/pages/privacy-policy",
+        "https://physiosupplies.co.uk/pages/contact",
+        "https://physiosupplies.co.uk/pages/about-us",
+        "https://physiosupplies.co.uk/pages/delivery-returns"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "04552007"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "610762760",
+          "scheme": "mod97",
+          "method": "explicit_gb",
+          "methods": [
+            "explicit_gb",
+            "vat_context"
+          ],
+          "snippet": "s@physiosupplies.co.uk VAT Number: GB 610 7627 60 Company number: 04552007 You must"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "13141201",
+      "company_name": "KYNDRYL UK LIMITED",
+      "norm_name": "KYNDRYLUKLTD",
+      "postcode": "EC2M 2AT",
+      "addr1": "2ND FLOOR",
+      "post_town": "LONDON",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "18/01/2021",
+      "sic1": "63110 - Data processing, hosting and related activities",
+      "mort_charges": 0,
+      "prev_name1": "IBM OCEAN UK LIMITED",
+      "email_domain": "kyndryl.com",
+      "fts_name": "KYNDRYL UK LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.kyndryl.com/us/en",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.kyndryl.com/us/en",
+        "https://www.kyndryl.com/us/en/terms",
+        "https://www.kyndryl.com/us/en/consulting/ai-innovation-lab",
+        "https://www.kyndryl.com/us/en/resources/reports/private-hybrid-cloud",
+        "https://www.kyndryl.com/us/en/resources/use-cases/ai/voice-activated-banking",
+        "https://www.kyndryl.com/us/en/privacy",
+        "https://www.kyndryl.com/us/en/campaign/policy-as-code"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER3_NAME_TOWN",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "01061914",
+      "company_name": "BIOMERIEUX UK LIMITED",
+      "norm_name": "BIOMERIEUXUKLTD",
+      "postcode": "RG24 8GU",
+      "addr1": "FIRST FLOOR SOUTH, CENTRAL 40",
+      "post_town": "BASINGSTOKE",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "19/07/1972",
+      "sic1": "32990 - Other manufacturing n.e.c.",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "biomerieux.com",
+      "fts_name": "bioMerieux UK Ltd"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.biomerieux.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.biomerieux.com/",
+        "https://www.biomerieux.com/corp/en/legal-notice.html",
+        "https://www.biomerieux.com/corp/en/sitemap/glossary-of-scientific-terms.html",
+        "https://www.biomerieux.com/corp/en/who-we-are/our-innovation-and-expertise.html",
+        "https://www.biomerieux.com/corp/en/our-offer/point-of-care.html?anchor=patient-condition",
+        "https://www.biomerieux.com/corp/en/our-offer/hospital-laboratory.html?anchor=patient-condition",
+        "https://www.biomerieux.com/corp/en/our-offer/hospital-laboratory/patient-condition/urinary-tract-infections.html"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER3_NAME_TOWN",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "09567186",
+      "company_name": "SIEMENS HEALTHCARE LIMITED",
+      "norm_name": "SIEMENSHEALTHCARELTD",
+      "postcode": "GU15 3YL",
+      "addr1": "PARK VIEW",
+      "post_town": "CAMBERLEY",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "29/04/2015",
+      "sic1": "32500 - Manufacture of medical and dental instruments and supplies",
+      "mort_charges": 0,
+      "prev_name1": "",
+      "email_domain": "siemens-healthineers.com",
+      "fts_name": "SIEMENS HEALTHCARE LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.siemens-healthineers.com",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.siemens-healthineers.com",
+        "https://www.siemens-healthineers.com/company",
+        "https://www.siemens-healthineers.com/innovations",
+        "https://www.siemens-healthineers.com/innovations/sensing",
+        "https://www.siemens-healthineers.com/innovations/robotics",
+        "https://www.siemens-healthineers.com/company/sustainability",
+        "https://www.siemens-healthineers.com/corporate/terms-of-use"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER3_NAME_TOWN",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "04530717",
+      "company_name": "UK INDEPENDENT MEDICAL SERVICES LIMITED",
+      "norm_name": "UKINDEPENDENTMEDICALSERVICESLTD",
+      "postcode": "DH4 5RA",
+      "addr1": "BRENNER HOUSE",
+      "post_town": "HOUGHTON LE SPRING",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "AUDIT EXEMPTION SUBSIDIARY",
+      "incorporation_date": "10/09/2002",
+      "sic1": "74909 - Other professional, scientific and technical activities n.e.c.",
+      "mort_charges": 9,
+      "prev_name1": "",
+      "email_domain": "ukim-oh.com",
+      "fts_name": "UK INDEPENDENT MEDICAL SERVICES LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.ukim-oh.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.ukim-oh.com/",
+        "https://www.ukim-oh.com/terms-conditions",
+        "https://www.ukim-oh.com/our-services/mental-wellbeing-in-legal-services",
+        "https://www.ukim-oh.com/faqs-insights/mental-health-insights-for-legal-professionals",
+        "https://www.ukim-oh.com/cookie-policy",
+        "https://www.ukim-oh.com/privacy-notice",
+        "https://www.ukim-oh.com/about/modern-slavery-human-trafficking-statement",
+        "https://www.ukim-oh.com/hubfs/EWUK-NET-ZERO-BOOKLET-SEPTEMBER-2026.pdf?hsLang=en"
+      ],
+      "pdfs_fetched": 1,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "04530717"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "07313690",
+      "company_name": "AQUA ALLIES LTD",
+      "norm_name": "AQUAALLIESLTD",
+      "postcode": "PE2 6UP",
+      "addr1": "UNIT 8",
+      "post_town": "ORTON SOUTHGATE, PETERBOROUGH",
+      "country": "UNITED KINGDOM",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "14/07/2010",
+      "sic1": "28960 - Manufacture of plastics and rubber machinery",
+      "mort_charges": 0,
+      "prev_name1": "AQUALOGIC WATER TREATMENT SPECIALISTS LTD",
+      "email_domain": "aqua-allies.co.uk",
+      "fts_name": "AQUA ALLIES LTD"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.aqua-allies.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.aqua-allies.co.uk/",
+        "https://www.aqua-allies.co.uk/contact",
+        "https://www.aqua-allies.co.uk/about-us"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "288085363",
+          "scheme": "mod9755",
+          "method": "vat_context",
+          "methods": [
+            "vat_context"
+          ],
+          "snippet": "pm Company Registration - 07313690 Vat Reg - 288085363 Aqua Allies LTD Unit 8 Manasty Roa"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "02554373",
+      "company_name": "MUNRO BUILDING SERVICES LIMITED",
+      "norm_name": "MUNROBUILDINGSERVICESLTD",
+      "postcode": "DE56 2BW",
+      "addr1": "HIGH EDGE COURT CHURCH STREET",
+      "post_town": "BELPER",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "01/11/1990",
+      "sic1": "43210 - Electrical installation",
+      "mort_charges": 14,
+      "prev_name1": "",
+      "email_domain": "munroservices.co.uk",
+      "fts_name": "MUNRO BUILDING SERVICES LIMITED"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://munroservices.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://munroservices.co.uk/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER4_COLLISION",
+      "identity_verified": false,
+      "crn_on_page": false,
+      "postcode_on_page": false,
+      "name_on_page": false,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "09340464",
+      "company_name": "SUPREME LINGUISTIC SERVICES LTD",
+      "norm_name": "SUPREMELINGUISTICSERVICESLTD",
+      "postcode": "B42 1DY",
+      "addr1": "STATION HOUSE BALTIMORE ROAD",
+      "post_town": "BIRMINGHAM",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "TOTAL EXEMPTION FULL",
+      "incorporation_date": "04/12/2014",
+      "sic1": "74300 - Translation and interpretation activities",
+      "mort_charges": 2,
+      "prev_name1": "",
+      "email_domain": "premiumlinguisticservices.com",
+      "fts_name": "SUPREME LINGUISTIC SERVICES LTD"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://www.premiumlinguisticservices.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://www.premiumlinguisticservices.com/",
+        "https://www.premiumlinguisticservices.com/legal",
+        "https://www.premiumlinguisticservices.com/private-sector",
+        "https://www.premiumlinguisticservices.com/terms-and-conditions",
+        "https://www.premiumlinguisticservices.com/privacy-policy",
+        "https://www.premiumlinguisticservices.com/modern-slavery-policy",
+        "https://www.premiumlinguisticservices.com/about-us"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": false,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "04545688",
+      "company_name": "VANDU LANGUAGE SERVICES LIMITED",
+      "norm_name": "VANDULANGUAGESERVICESLTD",
+      "postcode": "BN7 2JZ",
+      "addr1": "36 ST. NICHOLAS LANE",
+      "post_town": "LEWES",
+      "country": "",
+      "company_category": "Private Limited Company",
+      "accounts_category": "UNAUDITED ABRIDGED",
+      "incorporation_date": "26/09/2002",
+      "sic1": "82990 - Other business support service activities n.e.c.",
+      "mort_charges": 0,
+      "prev_name1": "VERBATIM LANGUAGE SERVICES LIMITED",
+      "email_domain": "vandu.co.uk",
+      "fts_name": "VANDU LANGUAGES"
+    },
+    "slug_matched": false,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://vandu.co.uk/",
+      "parked": false,
+      "pages_fetched": [
+        "https://vandu.co.uk/",
+        "https://vandu.co.uk/privacynotice",
+        "https://vandu.co.uk/covid-19-policy",
+        "https://vandu.co.uk/FAQ",
+        "https://vandu.co.uk/contact",
+        "https://vandu.co.uk/terms-and-conditions"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER1_CRN",
+      "identity_verified": true,
+      "crn_on_page": true,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [
+        "04545688"
+      ],
+      "conflicting_crns": [],
+      "vat_candidates": [
+        {
+          "vat": "807397310",
+          "scheme": "mod97",
+          "method": "vat_context",
+          "methods": [
+            "vat_context"
+          ],
+          "snippet": "and Wales Company Reg. No: 4545688 VAT No: 807 397310 \u00a9Copyright 2014 Vandu Language Ser"
+        }
+      ]
+    }
+  },
+  {
+    "v2_crawled": true,
+    "rec": {
+      "company_number": "05551907",
+      "company_name": "THEBIGWORD GROUP LIMITED",
+      "norm_name": "THEBIGWORDGROUPLTD",
+      "postcode": "LS11 0PA",
+      "addr1": "SUITE U2, GROUND FLOOR ARLINGTON BUSINESS CENTRE",
+      "post_town": "LEEDS",
+      "country": "ENGLAND",
+      "company_category": "Private Limited Company",
+      "accounts_category": "FULL",
+      "incorporation_date": "01/09/2005",
+      "sic1": "74300 - Translation and interpretation activities",
+      "mort_charges": 7,
+      "prev_name1": "THEBIGWORD GROUP LIMITED",
+      "email_domain": "thebigword.com",
+      "fts_name": "THEBIGWORD GROUP LIMITED"
+    },
+    "slug_matched": true,
+    "crawl": {
+      "reachable": true,
+      "final_url": "https://en-gb.thebigword.com/",
+      "parked": false,
+      "pages_fetched": [
+        "https://en-gb.thebigword.com/",
+        "https://en-gb.thebigword.com/privacy-policy/",
+        "https://en-gb.thebigword.com/cookies-policy/",
+        "https://en-gb.thebigword.com/safeguarding-policy/",
+        "https://en-gb.thebigword.com/modern-slavery-policy/",
+        "https://en-gb.thebigword.com/job-application-privacy/",
+        "https://en-gb.thebigword.com/artificial-intelligence-ai-policy/"
+      ],
+      "pdfs_fetched": 0,
+      "error": null
+    },
+    "identity": {
+      "identity_tier": "TIER2_POSTCODE",
+      "identity_verified": true,
+      "crn_on_page": false,
+      "postcode_on_page": true,
+      "name_on_page": true,
+      "page_crns": [],
+      "conflicting_crns": [],
+      "vat_candidates": []
+    }
+  }
+]
